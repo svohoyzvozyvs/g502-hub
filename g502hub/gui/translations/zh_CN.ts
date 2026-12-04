@@ -4,47 +4,47 @@
 <context>
     <name>AboutPage</name>
     <message>
-        <location filename="../pages/about.py" line="38"/>
+        <location filename="../pages/about.py" line="38" />
         <source>ABOUT</source>
         <translation>关于</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="52"/>
+        <location filename="../pages/about.py" line="52" />
         <source>MADE BY</source>
         <translation>开发作者</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="75"/>
+        <location filename="../pages/about.py" line="75" />
         <source>Version {version}   ·   Free software under the GNU GPL v3 or later</source>
         <translation>版本 {version}   ·   遵循 GNU GPL v3 或更高版本的自由软件</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="78"/>
+        <location filename="../pages/about.py" line="78" />
         <source>BUILT ON THE WORK OF</source>
         <translation>致谢与引用项目</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="90"/>
+        <location filename="../pages/about.py" line="90" />
         <source>About</source>
         <translation>关于 G502 Hub</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="93"/>
+        <location filename="../pages/about.py" line="93" />
         <source>This computer</source>
         <translation>当前电脑系统环境</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="97"/>
+        <location filename="../pages/about.py" line="97" />
         <source>Copy for a bug report</source>
         <translation>复制系统环境信息（用于反馈 Bug）</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="111"/>
+        <location filename="../pages/about.py" line="111" />
         <source>Mouse not connected</source>
         <translation>未检测到鼠标连接</translation>
     </message>
     <message>
-        <location filename="../pages/about.py" line="119"/>
+        <location filename="../pages/about.py" line="119" />
         <source>Copied. Paste it into your bug report.</source>
         <translation>已复制到剪贴板，可在提交 Issue 时直接粘贴。</translation>
     </message>
@@ -52,297 +52,297 @@
 <context>
     <name>AssignmentsPage</name>
     <message>
-        <location filename="../pages/assignments.py" line="22"/>
+        <location filename="../pages/assignments.py" line="22" />
         <source>Copy</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="23"/>
+        <location filename="../pages/assignments.py" line="23" />
         <source>Paste</source>
         <translation>粘贴</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="24"/>
+        <location filename="../pages/assignments.py" line="24" />
         <source>Cut</source>
         <translation>剪切</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="25"/>
+        <location filename="../pages/assignments.py" line="25" />
         <source>Undo</source>
         <translation>撤销</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="26"/>
+        <location filename="../pages/assignments.py" line="26" />
         <source>Redo</source>
         <translation>重做</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="27"/>
+        <location filename="../pages/assignments.py" line="27" />
         <source>Select all</source>
         <translation>全选</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="28"/>
+        <location filename="../pages/assignments.py" line="28" />
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="29"/>
+        <location filename="../pages/assignments.py" line="29" />
         <source>Find</source>
         <translation>查找</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="30"/>
+        <location filename="../pages/assignments.py" line="30" />
         <source>New tab</source>
         <translation>新建标签页</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="31"/>
+        <location filename="../pages/assignments.py" line="31" />
         <source>Close tab</source>
         <translation>关闭标签页</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="32"/>
+        <location filename="../pages/assignments.py" line="32" />
         <source>Reopen tab</source>
         <translation>重新打开标签页</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="33"/>
+        <location filename="../pages/assignments.py" line="33" />
         <source>Next tab</source>
         <translation>下一个标签页</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="34"/>
+        <location filename="../pages/assignments.py" line="34" />
         <source>Previous tab</source>
         <translation>上一个标签页</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="35"/>
+        <location filename="../pages/assignments.py" line="35" />
         <source>Switch window</source>
         <translation>切换窗口</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="36"/>
+        <location filename="../pages/assignments.py" line="36" />
         <source>Show desktop</source>
         <translation>显示桌面</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="37"/>
+        <location filename="../pages/assignments.py" line="37" />
         <source>Lock screen</source>
         <translation>锁定屏幕</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="38"/>
+        <location filename="../pages/assignments.py" line="38" />
         <source>Screenshot</source>
         <translation>截图</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="39"/>
+        <location filename="../pages/assignments.py" line="39" />
         <source>Escape</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="40"/>
+        <location filename="../pages/assignments.py" line="40" />
         <source>Enter</source>
         <translation>回车</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="41"/>
+        <location filename="../pages/assignments.py" line="41" />
         <source>Delete</source>
         <translation>删除</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="57"/>
+        <location filename="../pages/assignments.py" line="57" />
         <source>ASSIGNMENTS</source>
         <translation>按键分配</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="65"/>
+        <location filename="../pages/assignments.py" line="65" />
         <source>Assignments</source>
         <translation>按键功能分配</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="68"/>
+        <location filename="../pages/assignments.py" line="68" />
         <source>Primary</source>
         <translation>默认层</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="68"/>
+        <location filename="../pages/assignments.py" line="68" />
         <source>G-Shift</source>
         <translation>G-Shift 层</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="82"/>
+        <location filename="../pages/assignments.py" line="82" />
         <source>Restore default</source>
         <translation>恢复默认</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="85"/>
+        <location filename="../pages/assignments.py" line="85" />
         <source>Disable</source>
         <translation>禁用此键</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="90"/>
+        <location filename="../pages/assignments.py" line="90" />
         <source>Toggle: press once to hold it down, again to let go</source>
         <translation>切换模式：按一下保持按下，再按一下松开</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="98"/>
+        <location filename="../pages/assignments.py" line="98" />
         <source>Commands</source>
         <translation>常用指令</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="98"/>
+        <location filename="../pages/assignments.py" line="98" />
         <source>Keys</source>
         <translation>按键输入</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="98"/>
+        <location filename="../pages/assignments.py" line="98" />
         <source>Media</source>
         <translation>多媒体</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="98"/>
+        <location filename="../pages/assignments.py" line="98" />
         <source>Macros</source>
         <translation>宏指令</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="105"/>
+        <location filename="../pages/assignments.py" line="105" />
         <source>Mouse</source>
         <translation>鼠标动作</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="106"/>
+        <location filename="../pages/assignments.py" line="106" />
         <source>Left click</source>
         <translation>左键单击</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="107"/>
+        <location filename="../pages/assignments.py" line="107" />
         <source>Right click</source>
         <translation>右键单击</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="108"/>
+        <location filename="../pages/assignments.py" line="108" />
         <source>Middle click</source>
         <translation>中键单击</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="109"/>
+        <location filename="../pages/assignments.py" line="109" />
         <source>Back</source>
         <translation>后退键</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="110"/>
+        <location filename="../pages/assignments.py" line="110" />
         <source>Forward</source>
         <translation>前进键</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="112"/>
+        <location filename="../pages/assignments.py" line="112" />
         <source>Scroll</source>
         <translation>滚轮动作</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="113"/>
+        <location filename="../pages/assignments.py" line="113" />
         <source>Scroll left</source>
         <translation>向左滚动</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="114"/>
+        <location filename="../pages/assignments.py" line="114" />
         <source>Scroll right</source>
         <translation>向右滚动</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="115"/>
+        <location filename="../pages/assignments.py" line="115" />
         <source>Scroll up</source>
         <translation>向上滚动</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="116"/>
+        <location filename="../pages/assignments.py" line="116" />
         <source>Scroll down</source>
         <translation>向下滚动</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="118"/>
+        <location filename="../pages/assignments.py" line="118" />
         <source>Sensitivity</source>
         <translation>灵敏度调节</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="119"/>
+        <location filename="../pages/assignments.py" line="119" />
         <source>DPI up</source>
         <translation>DPI 增加</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="120"/>
+        <location filename="../pages/assignments.py" line="120" />
         <source>DPI down</source>
         <translation>DPI 减少</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="121"/>
+        <location filename="../pages/assignments.py" line="121" />
         <source>DPI cycle</source>
         <translation>DPI 循环切换</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="122"/>
+        <location filename="../pages/assignments.py" line="122" />
         <source>DPI default</source>
         <translation>恢复默认 DPI</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="123"/>
+        <location filename="../pages/assignments.py" line="123" />
         <source>DPI shift (sniper)</source>
         <translation>DPI 切换（狙击键）</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="125"/>
+        <location filename="../pages/assignments.py" line="125" />
         <source>Profiles</source>
         <translation>配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="126"/>
+        <location filename="../pages/assignments.py" line="126" />
         <source>Next profile</source>
         <translation>下一个配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="127"/>
+        <location filename="../pages/assignments.py" line="127" />
         <source>Previous profile</source>
         <translation>上一个配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="128"/>
+        <location filename="../pages/assignments.py" line="128" />
         <source>Cycle profiles</source>
         <translation>循环切换配置</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="130"/>
+        <location filename="../pages/assignments.py" line="130" />
         <source>Layers</source>
         <translation>按键层切换</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="131"/>
+        <location filename="../pages/assignments.py" line="131" />
         <source>G-Shift (hold)</source>
         <translation>G-Shift（按住切换）</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="153"/>
+        <location filename="../pages/assignments.py" line="153" />
         <source>Press a key or combination</source>
         <translation>录入按键或快捷组合键</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="157"/>
+        <location filename="../pages/assignments.py" line="157" />
         <source>Common shortcuts</source>
         <translation>系统常用快捷键</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="189"/>
+        <location filename="../pages/assignments.py" line="189" />
         <source>Make a macro…</source>
         <translation>创建新宏…</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="221"/>
+        <location filename="../pages/assignments.py" line="221" />
         <source>Remove left click?</source>
         <translation>是否移除左键单击功能？</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="222"/>
+        <location filename="../pages/assignments.py" line="222" />
         <source>No other button is set to Left click. Without one you can only click with the keyboard or touchpad until you change it back.
 
 Continue?</source>
@@ -351,64 +351,64 @@ Continue?</source>
 是否继续？</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="257"/>
+        <location filename="../pages/assignments.py" line="257" />
         <source>{action} (toggle), run by the app</source>
         <translation>{action}（切换），电脑应用运行</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="267"/>
-        <source>Couldn&apos;t put the macro on {button}: {error}</source>
+        <location filename="../pages/assignments.py" line="267" />
+        <source>Couldn't put the macro on {button}: {error}</source>
         <translation>无法将宏分配给 {button}：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="260"/>
-        <location filename="../pages/assignments.py" line="275"/>
+        <location filename="../pages/assignments.py" line="260" />
+        <location filename="../pages/assignments.py" line="275" />
         <source>saved on the mouse</source>
         <translation>板载内存运行</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="260"/>
-        <location filename="../pages/assignments.py" line="275"/>
+        <location filename="../pages/assignments.py" line="260" />
+        <location filename="../pages/assignments.py" line="275" />
         <source>run by the app</source>
         <translation>电脑应用运行</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="281"/>
+        <location filename="../pages/assignments.py" line="281" />
         <source>Pick a macro for this button.</source>
         <translation>请为此按键选择要绑定的宏。</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="282"/>
-        <source>You don&apos;t have any macros yet.</source>
+        <location filename="../pages/assignments.py" line="282" />
+        <source>You don't have any macros yet.</source>
         <translation>尚未创建任何宏，点击下方按钮开始创建。</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="304"/>
+        <location filename="../pages/assignments.py" line="304" />
         <source>G-Shift layer: </source>
         <translation>G-Shift 层：</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="312"/>
-        <source>G1 can&apos;t toggle, so you can always click.</source>
+        <location filename="../pages/assignments.py" line="312" />
+        <source>G1 can't toggle, so you can always click.</source>
         <translation>G1 不能设为切换，以确保始终可以点击。</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="314"/>
+        <location filename="../pages/assignments.py" line="314" />
         <source>Set this button to a key or a mouse button first.</source>
         <translation>请先将此按键设为键盘按键或鼠标按键。</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="317"/>
-        <source>G502 Hub does the toggling, so this button does nothing while the app isn&apos;t running.</source>
+        <location filename="../pages/assignments.py" line="317" />
+        <source>G502 Hub does the toggling, so this button does nothing while the app isn't running.</source>
         <translation>切换由 G502 Hub 完成，应用未运行时此按键不起作用。</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="327"/>
+        <location filename="../pages/assignments.py" line="327" />
         <source>No button is set to G-Shift on the primary layer yet. Set one (G6 works well) to use this layer.</source>
         <translation>默认层尚未配置 G-Shift 键。请先在默认层指定一个按键（推荐拇指 G6 键）作为 G-Shift 触发键。</translation>
     </message>
     <message>
-        <location filename="../pages/assignments.py" line="330"/>
+        <location filename="../pages/assignments.py" line="330" />
         <source>While the G-Shift button is held, buttons do this instead.</source>
         <translation>在按住 G-Shift 键期间，按下各按键将触发本层的备用功能。</translation>
     </message>
@@ -416,22 +416,22 @@ Continue?</source>
 <context>
     <name>ColorPicker</name>
     <message>
-        <location filename="../widgets.py" line="338"/>
+        <location filename="../widgets.py" line="338" />
         <source>Hex color, e.g. #14b4ff</source>
         <translation>十六进制颜色值，例如 #14b4ff</translation>
     </message>
     <message>
-        <location filename="../widgets.py" line="360"/>
+        <location filename="../widgets.py" line="360" />
         <source>My colors</source>
         <translation>自定义预设颜色</translation>
     </message>
     <message>
-        <location filename="../widgets.py" line="376"/>
+        <location filename="../widgets.py" line="376" />
         <source>right-click to remove</source>
         <translation>右键点击删除</translation>
     </message>
     <message>
-        <location filename="../widgets.py" line="395"/>
+        <location filename="../widgets.py" line="395" />
         <source>Save the current color</source>
         <translation>收藏当前颜色</translation>
     </message>
@@ -439,7 +439,7 @@ Continue?</source>
 <context>
     <name>DpiTrack</name>
     <message>
-        <location filename="../pages/sensitivity.py" line="32"/>
+        <location filename="../pages/sensitivity.py" line="32" />
         <source>Drag a level to change it. Click the track to add a level there.</source>
         <translation>拖动滑块可微调 DPI。点击刻度轨道可在此处新增档位。</translation>
     </message>
@@ -447,320 +447,320 @@ Continue?</source>
 <context>
     <name>GamesPage</name>
     <message>
-        <location filename="../pages/games.py" line="69"/>
+        <location filename="../pages/games.py" line="69" />
         <source>GAMES &amp; APPS</source>
         <translation>游戏与应用</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="89"/>
+        <location filename="../pages/games.py" line="89" />
         <source>Games &amp; apps</source>
         <translation>游戏与应用情景模式</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="92"/>
-        <source>Make the mouse react to what you&apos;re doing: a game, an app, a YouTube video or an anime. The first rule that matches wins; when none does, your normal lighting and profile come back.</source>
+        <location filename="../pages/games.py" line="92" />
+        <source>Make the mouse react to what you're doing: a game, an app, a YouTube video or an anime. The first rule that matches wins; when none does, your normal lighting and profile come back.</source>
         <translation>让鼠标智能感知当前正在进行的操作并自动切换灯效与配置（如启动游戏、打开指定软件或播放特定视频）。自上而下优先匹配首条生效规则；退出后自动恢复默认设置。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="96"/>
+        <location filename="../pages/games.py" line="96" />
         <source>Right now</source>
         <translation>当前前台状态</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="101"/>
+        <location filename="../pages/games.py" line="101" />
         <source>Rules</source>
         <translation>规则列表</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="105"/>
+        <location filename="../pages/games.py" line="105" />
         <source>+  Add rule</source>
         <translation>+  添加规则</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="126"/>
+        <location filename="../pages/games.py" line="126" />
         <source>While {game} is running</source>
         <translation>当 {game} 正在运行时</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="130"/>
+        <location filename="../pages/games.py" line="130" />
         <source>While “{short}” plays</source>
         <translation>当正在播放“{short}”时</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="133"/>
+        <location filename="../pages/games.py" line="133" />
         <source>While {app} is in front</source>
         <translation>当 {app} 处于前台激活时</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="136"/>
+        <location filename="../pages/games.py" line="136" />
         <source>For something you did recently</source>
         <translation>为近期运行过的游戏或应用添加规则</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="139"/>
+        <location filename="../pages/games.py" line="139" />
         <source>Ready-made</source>
         <translation>推荐预设模版</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="144"/>
+        <location filename="../pages/games.py" line="144" />
         <source>Blank rule</source>
         <translation>空白自定义规则</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="144"/>
-        <location filename="../pages/games.py" line="252"/>
+        <location filename="../pages/games.py" line="144" />
+        <location filename="../pages/games.py" line="252" />
         <source>New rule</source>
         <translation>新建规则</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="156"/>
+        <location filename="../pages/games.py" line="156" />
         <source>No rules yet. Try YouTube from the ready-made ones.</source>
         <translation>暂无规则。可以先试试预设的 YouTube 或游戏模版。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="161"/>
+        <location filename="../pages/games.py" line="161" />
         <source>Not watching yet.</source>
         <translation>尚未开启前台检测。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="166"/>
+        <location filename="../pages/games.py" line="166" />
         <source>Looking…</source>
         <translation>正在检测前台应用…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="169"/>
+        <location filename="../pages/games.py" line="169" />
         <source>Game: {name}</source>
         <translation>检测到游戏：{name}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="173"/>
+        <location filename="../pages/games.py" line="173" />
         <source>In front: {app}{sub}</source>
         <translation>前台窗口：{app}{sub}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="175"/>
+        <location filename="../pages/games.py" line="175" />
         <source>(untitled)</source>
         <translation>(未命名媒体)</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="177"/>
+        <location filename="../pages/games.py" line="177" />
         <source>Playing: {title} · {player}</source>
         <translation>正在播放：{title} · {player}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="178"/>
+        <location filename="../pages/games.py" line="178" />
         <source>Rule: {name}</source>
         <translation>已命中规则：{name}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="178"/>
+        <location filename="../pages/games.py" line="178" />
         <source>No rule matches</source>
         <translation>当前无匹配规则（使用默认配置）</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="195"/>
-        <location filename="../pages/games.py" line="319"/>
+        <location filename="../pages/games.py" line="195" />
+        <location filename="../pages/games.py" line="319" />
         <source>Rule</source>
         <translation>规则配置</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="198"/>
+        <location filename="../pages/games.py" line="198" />
         <source>Name</source>
         <translation>规则名称</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="203"/>
+        <location filename="../pages/games.py" line="203" />
         <source>When</source>
         <translation>触发时机</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="218"/>
+        <location filename="../pages/games.py" line="218" />
         <source>Lighting</source>
         <translation>关联联动灯效</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="219"/>
-        <location filename="../pages/games.py" line="233"/>
-        <source>Don&apos;t change</source>
+        <location filename="../pages/games.py" line="219" />
+        <location filename="../pages/games.py" line="233" />
+        <source>Don't change</source>
         <translation>保持当前灯效不变</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="28"/>
+        <location filename="../../rules.py" line="28" />
         <source>Game-driven</source>
         <translation>游戏事件原生联动驱动</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="16"/>
+        <location filename="../../rules.py" line="16" />
         <source>A game is running</source>
         <translation>游戏正在运行</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="17"/>
+        <location filename="../../rules.py" line="17" />
         <source>This app is in front</source>
         <translation>当前应用在前台</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="18"/>
+        <location filename="../../rules.py" line="18" />
         <source>The window title contains</source>
         <translation>窗口标题包含</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="19"/>
+        <location filename="../../rules.py" line="19" />
         <source>Playing media contains</source>
         <translation>播放媒体包含</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="25"/>
+        <location filename="../../rules.py" line="25" />
         <source>Color</source>
         <translation>灯光颜色</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="26"/>
+        <location filename="../../rules.py" line="26" />
         <source>Breathing</source>
         <translation>呼吸灯</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="27"/>
+        <location filename="../../rules.py" line="27" />
         <source>Cover art colors</source>
         <translation>封面色彩</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="29"/>
+        <location filename="../../rules.py" line="29" />
         <source>Screen sampler</source>
         <translation>屏幕采样器</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="30"/>
+        <location filename="../../rules.py" line="30" />
         <source>Audio visualizer</source>
         <translation>音频律动</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="31"/>
+        <location filename="../../rules.py" line="31" />
         <source>Color wave</source>
         <translation>色彩波浪</translation>
     </message>
     <message>
-        <location filename="../../rules.py" line="32"/>
+        <location filename="../../rules.py" line="32" />
         <source>DPI colors</source>
         <translation>DPI 状态指示色</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="225"/>
+        <location filename="../pages/games.py" line="225" />
         <source>Breathing speed</source>
         <translation>呼吸周期速率</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="230"/>
+        <location filename="../pages/games.py" line="230" />
         <source>Profile slot</source>
         <translation>关联板载配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="231"/>
+        <location filename="../pages/games.py" line="231" />
         <source>Switch to an onboard profile (its DPI levels, buttons and report rate) while the rule matches.</source>
         <translation>当本规则命中生效时，自动切换至该板载槽位配置（包含对应的 DPI 档位、按键映射及回报率）。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="233"/>
+        <location filename="../pages/games.py" line="233" />
         <source>Slot {n}</source>
         <translation>槽位 {n}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="238"/>
+        <location filename="../pages/games.py" line="238" />
         <source>Save rule</source>
         <translation>保存规则</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="242"/>
+        <location filename="../pages/games.py" line="242" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="252"/>
+        <location filename="../pages/games.py" line="252" />
         <source>Edit rule</source>
         <translation>编辑规则</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="256"/>
+        <location filename="../pages/games.py" line="256" />
         <source>Any game</source>
         <translation>任意 Steam 游戏</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="278"/>
+        <location filename="../pages/games.py" line="278" />
         <source>Window class, e.g. firefox, mpv, org.kde.dolphin</source>
         <translation>应用程序窗口类名，例如 firefox、mpv、org.kde.dolphin</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="280"/>
+        <location filename="../pages/games.py" line="280" />
         <source>Matches the app exactly.</source>
         <translation>精确匹配应用程序类名（WM_CLASS）。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="282"/>
+        <location filename="../pages/games.py" line="282" />
         <source>Text in the window title, e.g. YouTube</source>
         <translation>窗口标题中的文本关键字，例如 YouTube、Bilibili</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="284"/>
+        <location filename="../pages/games.py" line="284" />
         <source>Matches any window title containing this text, upper or lower case.</source>
         <translation>匹配任意包含此关键字的窗口标题（不区分大小写）。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="286"/>
+        <location filename="../pages/games.py" line="286" />
         <source>Text in the title, artist or page, e.g. youtube or One Piece</source>
         <translation>歌曲/视频标题、艺术家或网页地址，例如 youtube 或 海贼王</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="288"/>
+        <location filename="../pages/games.py" line="288" />
         <source>Matches while something is playing (browsers, mpv, VLC, Spotify, anime apps…) and its title, artist or web address contains this text.</source>
         <translation>当播放器（浏览器、mpv、VLC、Spotify、网易云等）正在播放且其标题、艺术家或网址包含此内容时触发。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="292"/>
+        <location filename="../pages/games.py" line="292" />
         <source>Steam and Proton games are found automatically, including non-Steam games added to Steam.</source>
         <translation>自动识别已安装的 Steam 及 Proton 游戏（包括添加至 Steam 的非 Steam 游戏）。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="295"/>
+        <location filename="../pages/games.py" line="295" />
         <source>Recently seen…</source>
         <translation>最近检测到的选项…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="305"/>
-        <source>Takes two colors from the game&apos;s cover art in your Steam library.</source>
+        <location filename="../pages/games.py" line="305" />
+        <source>Takes two colors from the game's cover art in your Steam library.</source>
         <translation>自动从 Steam 游戏库中的官方封面海报提取两个代表性色调。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="306"/>
+        <location filename="../pages/games.py" line="306" />
         <source>Lets the game drive the lights: live events in CS2 and Dota 2, and Proton games with Logitech lighting once the LIGHTSYNC bridge is on (Settings). Other games get their cover art colors.</source>
         <translation>让游戏控制灯光：CS2 和 Dota 2 中的实时事件，以及开启 LIGHTSYNC 桥接（设置）后的带罗技灯效的 Proton 游戏。其它游戏将使用其封面艺术色彩。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="309"/>
+        <location filename="../pages/games.py" line="309" />
         <source>Uses your Screen sampler settings from Lightsync.</source>
         <translation>使用“LIGHTSYNC”页面中设置的屏幕采样器配置。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="310"/>
+        <location filename="../pages/games.py" line="310" />
         <source>Uses your Audio visualizer settings from Lightsync.</source>
         <translation>使用“LIGHTSYNC”页面中设置的音频律动配置。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="311"/>
+        <location filename="../pages/games.py" line="311" />
         <source>Uses your Color wave settings from Lightsync.</source>
         <translation>使用“LIGHTSYNC”页面中设置的色彩波浪配置。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="312"/>
+        <location filename="../pages/games.py" line="312" />
         <source>Uses your DPI colors from Lightsync.</source>
         <translation>使用“LIGHTSYNC”页面中设置的 DPI 档位颜色配置。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="327"/>
+        <location filename="../pages/games.py" line="327" />
         <source>Type what to look for first.</source>
         <translation>请先填写触发条件的匹配内容。</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="354"/>
+        <location filename="../pages/games.py" line="354" />
         <source>Slot {value}</source>
         <translation>槽位 {value}</translation>
     </message>
@@ -768,13 +768,13 @@ Continue?</source>
 <context>
     <name>KeyCapture</name>
     <message>
-        <location filename="../widgets.py" line="471"/>
-        <location filename="../widgets.py" line="481"/>
+        <location filename="../widgets.py" line="471" />
+        <location filename="../widgets.py" line="481" />
         <source>Click, then press a key combination</source>
         <translation>点击此处，然后按下键盘按键或组合键</translation>
     </message>
     <message>
-        <location filename="../widgets.py" line="481"/>
+        <location filename="../widgets.py" line="481" />
         <source>Press keys now… (Esc to cancel)</source>
         <translation>请按键…（按 Esc 取消）</translation>
     </message>
@@ -782,292 +782,292 @@ Continue?</source>
 <context>
     <name>Labels</name>
     <message>
-        <location filename="../labels.py" line="8"/>
+        <location filename="../labels.py" line="8" />
         <source>G1 · Left click</source>
         <translation>G1 · 左键单击</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="9"/>
+        <location filename="../labels.py" line="9" />
         <source>G2 · Right click</source>
         <translation>G2 · 右键单击</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="10"/>
+        <location filename="../labels.py" line="10" />
         <source>G3 · Wheel click</source>
         <translation>G3 · 滚轮点击</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="11"/>
+        <location filename="../labels.py" line="11" />
         <source>G4 · Back</source>
         <translation>G4 · 后退键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="12"/>
+        <location filename="../labels.py" line="12" />
         <source>G5 · Forward</source>
         <translation>G5 · 前进键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="13"/>
+        <location filename="../labels.py" line="13" />
         <source>G6 · Sniper</source>
         <translation>G6 · DPI 切换 (狙击键)</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="14"/>
+        <location filename="../labels.py" line="14" />
         <source>G7 · Front left</source>
         <translation>G7 · 左前端按键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="15"/>
+        <location filename="../labels.py" line="15" />
         <source>G8 · Behind G7</source>
         <translation>G8 · 左键旁后按键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="16"/>
+        <location filename="../labels.py" line="16" />
         <source>G9 · Behind wheel</source>
         <translation>G9 · 滚轮后方按键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="17"/>
+        <location filename="../labels.py" line="17" />
         <source>Wheel tilt right</source>
         <translation>滚轮向右倾斜</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="18"/>
+        <location filename="../labels.py" line="18" />
         <source>Wheel tilt left</source>
         <translation>滚轮向左倾斜</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="22"/>
+        <location filename="../labels.py" line="22" />
         <source>Left click</source>
         <translation>左键单击</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="23"/>
+        <location filename="../labels.py" line="23" />
         <source>Right click</source>
         <translation>右键单击</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="24"/>
+        <location filename="../labels.py" line="24" />
         <source>Middle click</source>
         <translation>中键单击</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="25"/>
+        <location filename="../labels.py" line="25" />
         <source>Back</source>
         <translation>后退键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="26"/>
+        <location filename="../labels.py" line="26" />
         <source>Forward</source>
         <translation>前进键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="30"/>
+        <location filename="../labels.py" line="30" />
         <source>Nothing</source>
         <translation>无功能</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="31"/>
+        <location filename="../labels.py" line="31" />
         <source>Scroll left</source>
         <translation>向左滚动</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="32"/>
+        <location filename="../labels.py" line="32" />
         <source>Scroll right</source>
         <translation>向右滚动</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="33"/>
+        <location filename="../labels.py" line="33" />
         <source>DPI up</source>
         <translation>DPI 增加</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="34"/>
+        <location filename="../labels.py" line="34" />
         <source>DPI down</source>
         <translation>DPI 减少</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="35"/>
+        <location filename="../labels.py" line="35" />
         <source>DPI cycle</source>
         <translation>DPI 循环</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="36"/>
+        <location filename="../labels.py" line="36" />
         <source>DPI default</source>
         <translation>默认 DPI</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="37"/>
+        <location filename="../labels.py" line="37" />
         <source>DPI shift (sniper)</source>
         <translation>DPI 切换（狙击键）</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="38"/>
+        <location filename="../labels.py" line="38" />
         <source>Next profile</source>
         <translation>下一个配置文件</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="39"/>
+        <location filename="../labels.py" line="39" />
         <source>Previous profile</source>
         <translation>上一个配置文件</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="40"/>
+        <location filename="../labels.py" line="40" />
         <source>Cycle profiles</source>
         <translation>循环配置文件</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="41"/>
+        <location filename="../labels.py" line="41" />
         <source>G-Shift</source>
         <translation>G-Shift</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="42"/>
+        <location filename="../labels.py" line="42" />
         <source>Scroll up</source>
         <translation>向上滚动</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="43"/>
+        <location filename="../labels.py" line="43" />
         <source>Scroll down</source>
         <translation>向下滚动</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="44"/>
+        <location filename="../labels.py" line="44" />
         <source>Battery status</source>
         <translation>电量状态</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="45"/>
+        <location filename="../labels.py" line="45" />
         <source>Mode switch</source>
         <translation>模式切换</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="46"/>
+        <location filename="../labels.py" line="46" />
         <source>Host button</source>
         <translation>主机切换键</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="50"/>
+        <location filename="../labels.py" line="50" />
         <source>Play / Pause</source>
         <translation>播放 / 暂停</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="51"/>
+        <location filename="../labels.py" line="51" />
         <source>Next track</source>
         <translation>下一曲</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="52"/>
+        <location filename="../labels.py" line="52" />
         <source>Previous track</source>
         <translation>上一曲</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="53"/>
+        <location filename="../labels.py" line="53" />
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="54"/>
+        <location filename="../labels.py" line="54" />
         <source>Mute</source>
         <translation>静音</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="55"/>
+        <location filename="../labels.py" line="55" />
         <source>Volume up</source>
         <translation>音量增大</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="56"/>
+        <location filename="../labels.py" line="56" />
         <source>Volume down</source>
         <translation>音量减小</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="57"/>
+        <location filename="../labels.py" line="57" />
         <source>Brightness up</source>
         <translation>提高亮度</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="58"/>
+        <location filename="../labels.py" line="58" />
         <source>Brightness down</source>
         <translation>降低亮度</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="59"/>
+        <location filename="../labels.py" line="59" />
         <source>Calculator</source>
         <translation>计算器</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="60"/>
+        <location filename="../labels.py" line="60" />
         <source>File manager</source>
         <translation>文件资源管理器</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="61"/>
+        <location filename="../labels.py" line="61" />
         <source>Mail</source>
         <translation>邮件</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="62"/>
+        <location filename="../labels.py" line="62" />
         <source>Browser home</source>
         <translation>浏览器主页</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="63"/>
+        <location filename="../labels.py" line="63" />
         <source>Browser back</source>
         <translation>浏览器后退</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="64"/>
+        <location filename="../labels.py" line="64" />
         <source>Browser forward</source>
         <translation>浏览器前进</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="65"/>
+        <location filename="../labels.py" line="65" />
         <source>Browser refresh</source>
         <translation>浏览器刷新</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="66"/>
+        <location filename="../labels.py" line="66" />
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="70"/>
+        <location filename="../labels.py" line="70" />
         <source>Off</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="71"/>
+        <location filename="../labels.py" line="71" />
         <source>Fixed</source>
         <translation>常亮</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="72"/>
+        <location filename="../labels.py" line="72" />
         <source>Breathing</source>
         <translation>呼吸灯</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="73"/>
+        <location filename="../labels.py" line="73" />
         <source>Color cycle</source>
         <translation>彩色循环</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="101"/>
+        <location filename="../labels.py" line="101" />
         <source>Switch to profile {slot}</source>
         <translation>切换到配置文件 {slot}</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="105"/>
+        <location filename="../labels.py" line="105" />
         <source>Macro</source>
         <translation>宏</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="107"/>
+        <location filename="../labels.py" line="107" />
         <source>Disabled</source>
         <translation>已禁用</translation>
     </message>
     <message>
-        <location filename="../labels.py" line="109"/>
+        <location filename="../labels.py" line="109" />
         <source>Not set</source>
         <translation>未设置</translation>
     </message>
@@ -1075,22 +1075,22 @@ Continue?</source>
 <context>
     <name>LevelRow</name>
     <message>
-        <location filename="../pages/sensitivity.py" line="125"/>
+        <location filename="../pages/sensitivity.py" line="125" />
         <source>Default</source>
         <translation>默认</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="129"/>
+        <location filename="../pages/sensitivity.py" line="129" />
         <source>Sniper</source>
         <translation>DPI 切换</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="135"/>
+        <location filename="../pages/sensitivity.py" line="135" />
         <source>Remove this level</source>
         <translation>删除此档位</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="141"/>
+        <location filename="../pages/sensitivity.py" line="141" />
         <source>Level {n}</source>
         <translation>档位 {n}</translation>
     </message>
@@ -1098,258 +1098,258 @@ Continue?</source>
 <context>
     <name>LightingPage</name>
     <message>
-        <location filename="../pages/lighting.py" line="14"/>
+        <location filename="../pages/lighting.py" line="14" />
         <source>Whole screen</source>
         <translation>全屏</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="15"/>
+        <location filename="../pages/lighting.py" line="15" />
         <source>Center (video)</source>
         <translation>屏幕中央 (视频)</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="16"/>
+        <location filename="../pages/lighting.py" line="16" />
         <source>Left edge</source>
         <translation>屏幕左侧</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="17"/>
+        <location filename="../pages/lighting.py" line="17" />
         <source>Right edge</source>
         <translation>屏幕右侧</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="18"/>
+        <location filename="../pages/lighting.py" line="18" />
         <source>Top edge</source>
         <translation>屏幕顶部</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="19"/>
+        <location filename="../pages/lighting.py" line="19" />
         <source>Bottom edge</source>
         <translation>屏幕底部</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="37"/>
+        <location filename="../pages/lighting.py" line="37" />
         <source>LIGHTSYNC</source>
         <translation>LIGHTSYNC</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="43"/>
+        <location filename="../pages/lighting.py" line="43" />
         <source>Lighting</source>
         <translation>灯光控制</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="46"/>
+        <location filename="../pages/lighting.py" line="46" />
         <source>On the mouse</source>
         <translation>鼠标板载灯效</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="46"/>
+        <location filename="../pages/lighting.py" line="46" />
         <source>Live effects</source>
         <translation>电脑联动实时灯效</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="61"/>
+        <location filename="../pages/lighting.py" line="61" />
         <source>Saved on the mouse, so it works without this app and on any computer.</source>
         <translation>保存在鼠标上，因此无需此应用即可在任何电脑上使用。</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="62"/>
+        <location filename="../pages/lighting.py" line="62" />
         <source>DPI lights</source>
         <translation>DPI 指示灯</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="62"/>
+        <location filename="../pages/lighting.py" line="62" />
         <source>Logo</source>
         <translation>LOGO 灯</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="65"/>
+        <location filename="../pages/lighting.py" line="65" />
         <source>Same effect on both zones</source>
         <translation>双灯区同步效果</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="71"/>
-        <location filename="../pages/lighting.py" line="166"/>
+        <location filename="../pages/lighting.py" line="71" />
+        <location filename="../pages/lighting.py" line="166" />
         <source>Effect</source>
         <translation>预设效果</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="73"/>
+        <location filename="../pages/lighting.py" line="73" />
         <source>Fixed</source>
         <translation>常亮单色</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="74"/>
+        <location filename="../pages/lighting.py" line="74" />
         <source>Breathing</source>
         <translation>呼吸循环</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="75"/>
+        <location filename="../pages/lighting.py" line="75" />
         <source>Color cycle</source>
         <translation>彩色循环</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="76"/>
+        <location filename="../pages/lighting.py" line="76" />
         <source>Off</source>
         <translation>关闭灯光</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="82"/>
+        <location filename="../pages/lighting.py" line="82" />
         <source>Color</source>
         <translation>灯光颜色</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="88"/>
+        <location filename="../pages/lighting.py" line="88" />
         <source>Rate</source>
         <translation>周期速率</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="92"/>
-        <location filename="../pages/lighting.py" line="214"/>
-        <location filename="../pages/lighting.py" line="231"/>
-        <location filename="../pages/lighting.py" line="244"/>
+        <location filename="../pages/lighting.py" line="92" />
+        <location filename="../pages/lighting.py" line="214" />
+        <location filename="../pages/lighting.py" line="231" />
+        <location filename="../pages/lighting.py" line="244" />
         <source>Brightness</source>
         <translation>灯光亮度</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="163"/>
+        <location filename="../pages/lighting.py" line="163" />
         <source>Made by G502 Hub while it runs. It keeps running in the tray when you close the window. Turn it off and the mouse goes back to its saved lighting.</source>
         <translation>由 G502 Hub 在电脑后台实时计算并流送给鼠标。关闭主窗口后仍可在系统托盘常驻运行。关闭实时灯效后鼠标将立即恢复板载灯效。</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="168"/>
+        <location filename="../pages/lighting.py" line="168" />
         <source>Screen sampler</source>
         <translation>屏幕采样器</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="169"/>
+        <location filename="../pages/lighting.py" line="169" />
         <source>Audio visualizer</source>
         <translation>音频律动</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="170"/>
+        <location filename="../pages/lighting.py" line="170" />
         <source>Color wave</source>
         <translation>色彩波浪</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="171"/>
+        <location filename="../pages/lighting.py" line="171" />
         <source>DPI colors</source>
         <translation>DPI 状态指示色</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="207"/>
-        <source>Follows what&apos;s on your screen: the film or video you&apos;re watching, or the game you&apos;re playing.</source>
+        <location filename="../pages/lighting.py" line="207" />
+        <source>Follows what's on your screen: the film or video you're watching, or the game you're playing.</source>
         <translation>动态拾取显示屏画面色彩：与当前正在播放的电影视频或游戏画面实时同色同步发光。</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="210"/>
+        <location filename="../pages/lighting.py" line="210" />
         <source>DPI lights follow</source>
         <translation>DPI 指示灯采样区域</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="211"/>
+        <location filename="../pages/lighting.py" line="211" />
         <source>Logo follows</source>
         <translation>LOGO 灯采样区域</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="212"/>
-        <location filename="../pages/lighting.py" line="229"/>
+        <location filename="../pages/lighting.py" line="212" />
+        <location filename="../pages/lighting.py" line="229" />
         <source>Style</source>
         <translation>色彩风格</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="212"/>
+        <location filename="../pages/lighting.py" line="212" />
         <source>Vivid</source>
         <translation>鲜艳明亮</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="212"/>
+        <location filename="../pages/lighting.py" line="212" />
         <source>Average</source>
         <translation>柔和均值</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="213"/>
-        <location filename="../pages/lighting.py" line="243"/>
+        <location filename="../pages/lighting.py" line="213" />
+        <location filename="../pages/lighting.py" line="243" />
         <source>Saturation</source>
         <translation>饱和度</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="215"/>
+        <location filename="../pages/lighting.py" line="215" />
         <source>Smoothing</source>
         <translation>平滑过渡</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="216"/>
+        <location filename="../pages/lighting.py" line="216" />
         <source>Choose another screen…</source>
         <translation>更换采样的显示器…</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="223"/>
+        <location filename="../pages/lighting.py" line="223" />
         <source>Reacts to the sound your computer is playing.</source>
         <translation>拾取系统音频输出，伴随音乐律动节拍发光。</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="225"/>
+        <location filename="../pages/lighting.py" line="225" />
         <source>Pulse</source>
         <translation>节拍脉冲</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="226"/>
+        <location filename="../pages/lighting.py" line="226" />
         <source>Spectrum</source>
         <translation>音频频谱</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="227"/>
+        <location filename="../pages/lighting.py" line="227" />
         <source>Rainbow beats</source>
         <translation>彩虹节拍</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="230"/>
+        <location filename="../pages/lighting.py" line="230" />
         <source>Sensitivity</source>
         <translation>音频灵敏度</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="232"/>
+        <location filename="../pages/lighting.py" line="232" />
         <source>Pulse color</source>
         <translation>脉冲灯光颜色</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="241"/>
+        <location filename="../pages/lighting.py" line="241" />
         <source>A rainbow that flows from the DPI lights to the logo.</source>
         <translation>一道动态彩虹光效在 DPI 指示灯与 LOGO 区域之间循环流转。</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="242"/>
+        <location filename="../pages/lighting.py" line="242" />
         <source>Cycle time</source>
         <translation>完整流动周期</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="245"/>
+        <location filename="../pages/lighting.py" line="245" />
         <source>Flow from the logo to the DPI lights</source>
         <translation>逆向流动（从 LOGO 流向 DPI 灯）</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="253"/>
-        <source>Both zones light up in the color of the DPI level you&apos;re on, so you can see it at a glance.</source>
+        <location filename="../pages/lighting.py" line="253" />
+        <source>Both zones light up in the color of the DPI level you're on, so you can see it at a glance.</source>
         <translation>双灯区均显示当前 DPI 档位专属颜色，档位一目了然。</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="255"/>
+        <location filename="../pages/lighting.py" line="255" />
         <source>Color for DPI level</source>
         <translation>各 DPI 档位专属颜色</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="291"/>
+        <location filename="../pages/lighting.py" line="291" />
         <source>Turn off</source>
         <translation>关闭实时灯效</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="291"/>
+        <location filename="../pages/lighting.py" line="291" />
         <source>Turn on</source>
         <translation>开启实时灯效</translation>
     </message>
     <message>
-        <location filename="../pages/lighting.py" line="298"/>
+        <location filename="../pages/lighting.py" line="298" />
         <source>{name} (a live effect) is showing on the mouse right now. Changing anything here turns it off.</source>
         <translation>当前鼠标正在显示实时联动灯效“{name}”。在此处修改板载设置将自动退出实时灯效。</translation>
     </message>
@@ -1357,85 +1357,108 @@ Continue?</source>
 <context>
     <name>LiveLighting</name>
     <message>
-        <location filename="../live.py" line="25"/>
+        <location filename="../live.py" line="25" />
         <source>Screen sampler</source>
         <translation>屏幕采样器</translation>
     </message>
     <message>
-        <location filename="../live.py" line="26"/>
+        <location filename="../live.py" line="26" />
         <source>Audio visualizer</source>
         <translation>音频律动</translation>
     </message>
     <message>
-        <location filename="../live.py" line="27"/>
+        <location filename="../live.py" line="27" />
         <source>Color wave</source>
         <translation>色彩波浪</translation>
     </message>
     <message>
-        <location filename="../live.py" line="28"/>
+        <location filename="../live.py" line="28" />
         <source>DPI colors</source>
         <translation>DPI 状态指示色</translation>
     </message>
     <message>
-        <location filename="../live.py" line="107"/>
+        <location filename="../live.py" line="107" />
         <source>{effect} is on</source>
         <translation>{effect} 已开启</translation>
     </message>
     <message>
-        <location filename="../live.py" line="116"/>
+        <location filename="../live.py" line="116" />
         <source>Live lighting off: back to the lighting saved on the mouse</source>
         <translation>实时联动灯效已关闭：恢复为鼠标板载保存的灯效</translation>
     </message>
     <message>
-        <location filename="../live.py" line="208"/>
+        <location filename="../live.py" line="208" />
         <source>Starting screen capture… pick a screen if asked</source>
         <translation>正在启动屏幕捕获… 若有系统弹窗请选择要采样的显示器</translation>
     </message>
     <message>
-        <location filename="../live.py" line="236"/>
+        <location filename="../live.py" line="236" />
         <source>Screen sampler is on</source>
         <translation>屏幕采样器已开启</translation>
     </message>
     <message>
-        <location filename="../live.py" line="238"/>
+        <location filename="../live.py" line="238" />
         <source>Screen sharing was cancelled, so the screen sampler is off</source>
         <translation>屏幕共享已取消，屏幕采样器已关闭</translation>
     </message>
     <message>
-        <location filename="../live.py" line="240"/>
+        <location filename="../live.py" line="240" />
         <source>Screen capture failed: {error}</source>
         <translation>屏幕捕获失败：{error}</translation>
     </message>
 </context>
 <context>
+    <name>LuaEngine</name>
+    <message>
+        <location filename="../lua_engine.py" line="165" />
+        <source>Panic: script stopped and all virtual keys released.</source>
+        <translation>紧急停止：脚本已停止，所有虚拟按键已释放。</translation>
+    </message>
+    <message>
+        <location filename="../lua_engine.py" line="211" />
+        <source>lupa (Lua 5.3 runtime) is not installed.</source>
+        <translation>未安装 lupa（Lua 5.3 运行时）。</translation>
+    </message>
+    <message>
+        <location filename="../lua_engine.py" line="225" />
+        <source>Slot {slot}</source>
+        <translation>槽位 {slot}</translation>
+    </message>
+    <message>
+        <location filename="../lua_engine.py" line="226" />
+        <source>Script loaded for {name} (slot {slot}).</source>
+        <translation>已为「{name}」（槽位 {slot}）加载脚本。</translation>
+    </message>
+</context>
+<context>
     <name>MacroCard</name>
     <message>
-        <location filename="../pages/macros.py" line="86"/>
+        <location filename="../pages/macros.py" line="86" />
         <source>with G-Shift</source>
         <translation>（配合 G-Shift）</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="87"/>
+        <location filename="../pages/macros.py" line="87" />
         <source>{button}{gshift} on slot {slot}</source>
         <translation>槽位 {slot} 上的 {button}{gshift}</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="89"/>
+        <location filename="../pages/macros.py" line="89" />
         <source>On {where}</source>
         <translation>已分配给：{where}</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="89"/>
+        <location filename="../pages/macros.py" line="89" />
         <source>Not on any button yet: pick it under Assignments.</source>
         <translation>尚未分配给任何按键：可在“按键分配”页面中指定。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="92"/>
+        <location filename="../pages/macros.py" line="92" />
         <source>Edit</source>
         <translation>编辑</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="96"/>
+        <location filename="../pages/macros.py" line="96" />
         <source>Delete</source>
         <translation>删除</translation>
     </message>
@@ -1443,318 +1466,318 @@ Continue?</source>
 <context>
     <name>MacrosPage</name>
     <message>
-        <location filename="../pages/macros.py" line="108"/>
+        <location filename="../pages/macros.py" line="108" />
         <source>MACROS</source>
         <translation>宏管理</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="128"/>
+        <location filename="../pages/macros.py" line="128" />
         <source>Macros</source>
         <translation>宏指令管理</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="131"/>
+        <location filename="../pages/macros.py" line="131" />
         <source>Saved on the mouse, a macro plays on any computer: keys, media keys, clicks, scrolling and waits. Run by G502 Hub, it can also type text and repeat while you hold the button, but needs the app running.</source>
         <translation>保存在鼠标上的宏可在任何电脑上运行：按键、多媒体键、点击、滚轮和等待。由 G502 Hub 运行的宏还可以键入文本并在按住按钮时循环，但需要应用保持运行。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="137"/>
+        <location filename="../pages/macros.py" line="137" />
         <source>+  New macro</source>
         <translation>+  新建宏</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="139"/>
-        <location filename="../pages/macros.py" line="294"/>
+        <location filename="../pages/macros.py" line="139" />
+        <location filename="../pages/macros.py" line="294" />
         <source>New macro</source>
         <translation>新建宏</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="151"/>
+        <location filename="../pages/macros.py" line="151" />
         <source>No macros yet.</source>
         <translation>暂无宏。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="160"/>
-        <location filename="../pages/macros.py" line="377"/>
-        <location filename="../pages/macros.py" line="387"/>
+        <location filename="../pages/macros.py" line="160" />
+        <location filename="../pages/macros.py" line="377" />
+        <location filename="../pages/macros.py" line="387" />
         <source>Macro</source>
         <translation>宏</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="163"/>
+        <location filename="../pages/macros.py" line="163" />
         <source>Name</source>
         <translation>名称</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="167"/>
+        <location filename="../pages/macros.py" line="167" />
         <source>Runs</source>
         <translation>运行方式</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="168"/>
+        <location filename="../pages/macros.py" line="168" />
         <source>Saved on the mouse</source>
         <translation>保存在鼠标上</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="168"/>
+        <location filename="../pages/macros.py" line="168" />
         <source>Run by G502 Hub</source>
         <translation>由 G502 Hub 运行</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="172"/>
+        <location filename="../pages/macros.py" line="172" />
         <source>Plays</source>
         <translation>触发模式</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="174"/>
+        <location filename="../pages/macros.py" line="174" />
         <source>Once per press</source>
         <translation>单次触发（按一下执行一次）</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="175"/>
+        <location filename="../pages/macros.py" line="175" />
         <source>Repeats while held</source>
         <translation>按住时循环执行</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="176"/>
+        <location filename="../pages/macros.py" line="176" />
         <source>Press to start, again to stop</source>
         <translation>开关循环（按一下开始，再按一下停止）</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="182"/>
+        <location filename="../pages/macros.py" line="182" />
         <source>Steps</source>
         <translation>动作步骤列表</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="189"/>
+        <location filename="../pages/macros.py" line="189" />
         <source>Remove</source>
         <translation>删除此步骤</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="194"/>
+        <location filename="../pages/macros.py" line="194" />
         <source>Hold for</source>
         <translation>按住时长</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="200"/>
+        <location filename="../pages/macros.py" line="200" />
         <source>a tap</source>
         <translation>轻按</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="204"/>
-        <source>Select a key or click step to set how long it&apos;s held down.</source>
+        <location filename="../pages/macros.py" line="204" />
+        <source>Select a key or click step to set how long it's held down.</source>
         <translation>选中按键或点击步骤，即可设置按住的时长。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="209"/>
+        <location filename="../pages/macros.py" line="209" />
         <source>Add a step</source>
         <translation>添加动作步骤</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="210"/>
+        <location filename="../pages/macros.py" line="210" />
         <source>Key</source>
         <translation>按键</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="210"/>
+        <location filename="../pages/macros.py" line="210" />
         <source>Text</source>
         <translation>文本输入</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="210"/>
+        <location filename="../pages/macros.py" line="210" />
         <source>Wait</source>
         <translation>延时</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="210"/>
+        <location filename="../pages/macros.py" line="210" />
         <source>Mouse</source>
         <translation>鼠标动作</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="210"/>
+        <location filename="../pages/macros.py" line="210" />
         <source>Media</source>
         <translation>多媒体键</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="222"/>
+        <location filename="../pages/macros.py" line="222" />
         <source>Recording keeps the waits between your key presses.</source>
         <translation>录制功能将忠实记录按键之间的真实时间间隔。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="227"/>
+        <location filename="../pages/macros.py" line="227" />
         <source>Text to type, e.g. gg wp</source>
         <translation>要自动输入的文本，例如 gg wp</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="229"/>
+        <location filename="../pages/macros.py" line="229" />
         <source>Add text</source>
         <translation>插入文本步骤</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="240"/>
+        <location filename="../pages/macros.py" line="240" />
         <source>Add wait</source>
         <translation>插入延时步骤</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="247"/>
+        <location filename="../pages/macros.py" line="247" />
         <source>Left click</source>
         <translation>左键单击</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="248"/>
+        <location filename="../pages/macros.py" line="248" />
         <source>Right click</source>
         <translation>右键单击</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="249"/>
+        <location filename="../pages/macros.py" line="249" />
         <source>Middle click</source>
         <translation>中键单击</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="250"/>
+        <location filename="../pages/macros.py" line="250" />
         <source>Back</source>
         <translation>后退键</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="251"/>
+        <location filename="../pages/macros.py" line="251" />
         <source>Forward</source>
         <translation>前进键</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="257"/>
+        <location filename="../pages/macros.py" line="257" />
         <source>Scroll up</source>
         <translation>向上滚动</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="257"/>
+        <location filename="../pages/macros.py" line="257" />
         <source>Scroll down</source>
         <translation>向下滚动</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="271"/>
+        <location filename="../pages/macros.py" line="271" />
         <source>Save macro</source>
         <translation>保存宏指令</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="275"/>
+        <location filename="../pages/macros.py" line="275" />
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="294"/>
+        <location filename="../pages/macros.py" line="294" />
         <source>Edit macro</source>
         <translation>编辑宏指令</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="374"/>
-        <source>Runs from the app, so there&apos;s no size limit. Its button does nothing while G502 Hub isn&apos;t running.</source>
+        <location filename="../pages/macros.py" line="374" />
+        <source>Runs from the app, so there's no size limit. Its button does nothing while G502 Hub isn't running.</source>
         <translation>由应用在电脑后台模拟运行，无动作步数和存储大小限制。但应用未运行时按键不会响应。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="380"/>
+        <location filename="../pages/macros.py" line="380" />
         <source>Uses {size} of {capacity} bytes of mouse memory.</source>
         <translation>当前动作已占用 {size} / {capacity} 字节板载内存。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="383"/>
-        <source>Can&apos;t be saved on the mouse: {error}. Choose “Run by G502 Hub” instead.</source>
+        <location filename="../pages/macros.py" line="383" />
+        <source>Can't be saved on the mouse: {error}. Choose “Run by G502 Hub” instead.</source>
         <translation>无法保存到鼠标板载芯片：{error}。建议切换为“由 G502 Hub 在电脑端运行”。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="391"/>
+        <location filename="../pages/macros.py" line="391" />
         <source>Add at least one step.</source>
         <translation>宏指令中必须至少包含一个动作步骤。</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="397"/>
-        <source>Can&apos;t be saved on the mouse: {error}</source>
+        <location filename="../pages/macros.py" line="397" />
+        <source>Can't be saved on the mouse: {error}</source>
         <translation>无法写入板载内存：{error}</translation>
     </message>
 </context>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../app.py" line="174"/>
+        <location filename="../app.py" line="177" />
         <source>ONBOARD MEMORY</source>
         <translation>板载内存</translation>
     </message>
     <message>
-        <location filename="../app.py" line="181"/>
+        <location filename="../app.py" line="184" />
         <source>Active onboard profile</source>
         <translation>当前激活的板载配置文件</translation>
     </message>
     <message>
-        <location filename="../app.py" line="192"/>
+        <location filename="../app.py" line="195" />
         <source>Current DPI on the mouse</source>
         <translation>鼠标当前 DPI</translation>
     </message>
     <message>
-        <location filename="../app.py" line="260"/>
+        <location filename="../app.py" line="264" />
         <source>Profile {n}</source>
         <translation>配置文件 {n}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="261"/>
+        <location filename="../app.py" line="265" />
         <source>PROFILE {n}:  {name}</source>
         <translation>配置 {n}：{name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="266"/>
+        <location filename="../app.py" line="270" />
         <source>ONBOARD MEMORY  ·  SLOT {slot}</source>
         <translation>板载内存  ·  槽位 {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="270"/>
+        <location filename="../app.py" line="274" />
         <source>{dpi} DPI   ·   LEVEL {level}/{total}</source>
         <translation>{dpi} DPI   ·   第 {level}/{total} 档</translation>
     </message>
     <message>
-        <location filename="../app.py" line="281"/>
+        <location filename="../app.py" line="285" />
         <source>ratbagd (Piper) is running and may overwrite your G-Shift layer. Close Piper / stop ratbagd.</source>
         <translation>检测到 ratbagd (Piper) 正在后台运行，可能会覆盖 G-Shift 按键层。建议关闭 Piper 或停止 ratbagd 服务。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="293"/>
+        <location filename="../app.py" line="297" />
         <source>Profile {slot}</source>
         <translation>配置文件 {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="294"/>
+        <location filename="../app.py" line="298" />
         <source>{name}  ·  slot {slot}</source>
         <translation>{name}  ·  槽位 {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="319"/>
+        <location filename="../app.py" line="323" />
         <source>Open G502 Hub</source>
         <translation>打开主界面</translation>
     </message>
     <message>
-        <location filename="../app.py" line="321"/>
+        <location filename="../app.py" line="325" />
         <source>Live lighting</source>
         <translation>实时联动灯效</translation>
     </message>
     <message>
-        <location filename="../app.py" line="325"/>
+        <location filename="../app.py" line="329" />
         <source>Quit</source>
         <translation>退出 G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="348"/>
+        <location filename="../app.py" line="352" />
         <source>Live lighting: {effect}</source>
         <translation>实时联动灯效：{effect}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="349"/>
+        <location filename="../app.py" line="353" />
         <source>G502 Hub · {effect} on</source>
         <translation>G502 Hub · {effect} 运行中</translation>
     </message>
     <message>
-        <location filename="../app.py" line="364"/>
+        <location filename="../app.py" line="369" />
         <source>G502 Hub {version} is out. Update it from Settings.</source>
         <translation>G502 Hub {version} 已发布，可在设置中更新。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="382"/>
+        <location filename="../app.py" line="387" />
         <source>G502 Hub keeps running in the tray. Quit it from the tray menu.</source>
         <translation>G502 Hub 将在系统托盘保持后台运行。可通过托盘右键菜单彻底退出。</translation>
     </message>
@@ -1762,22 +1785,22 @@ Continue?</source>
 <context>
     <name>MouseView</name>
     <message>
-        <location filename="../mouse_view.py" line="92"/>
+        <location filename="../mouse_view.py" line="92" />
         <source>Getting the picture of your G502 HERO from logitechg.com…</source>
         <translation>正在从 logitechg.com 下载 G502 HERO 官方外观图…</translation>
     </message>
     <message>
-        <location filename="../mouse_view.py" line="99"/>
+        <location filename="../mouse_view.py" line="99" />
         <source>damaged file</source>
         <translation>文件损坏</translation>
     </message>
     <message>
-        <location filename="../mouse_view.py" line="100"/>
-        <source>Couldn&apos;t download the picture of the mouse ({error}). </source>
+        <location filename="../mouse_view.py" line="100" />
+        <source>Couldn't download the picture of the mouse ({error}). </source>
         <translation>无法下载鼠标外观图（{error}）。</translation>
     </message>
     <message>
-        <location filename="../mouse_view.py" line="101"/>
+        <location filename="../mouse_view.py" line="101" />
         <source>Click here to try again.</source>
         <translation>点击此处重试。</translation>
     </message>
@@ -1785,12 +1808,12 @@ Continue?</source>
 <context>
     <name>PhotoSkin</name>
     <message>
-        <location filename="../photo.py" line="119"/>
+        <location filename="../photo.py" line="119" />
         <source>DPI LIGHTS</source>
         <translation>DPI 指示灯</translation>
     </message>
     <message>
-        <location filename="../photo.py" line="120"/>
+        <location filename="../photo.py" line="120" />
         <source>LOGO</source>
         <translation>LOGO 灯</translation>
     </message>
@@ -1798,17 +1821,17 @@ Continue?</source>
 <context>
     <name>Placeholder</name>
     <message>
-        <location filename="../app.py" line="39"/>
+        <location filename="../app.py" line="41" />
         <source>Connect your G502 HERO</source>
         <translation>请连接你的 G502 HERO 鼠标</translation>
     </message>
     <message>
-        <location filename="../app.py" line="43"/>
+        <location filename="../app.py" line="45" />
         <source>Looking for the mouse…</source>
         <translation>正在寻找鼠标设备…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="49"/>
+        <location filename="../app.py" line="51" />
         <source>Allow access (asks for your password)</source>
         <translation>授权访问权限（需要管理员密码）</translation>
     </message>
@@ -1816,52 +1839,52 @@ Continue?</source>
 <context>
     <name>ProfilesPage</name>
     <message>
-        <location filename="../pages/profiles.py" line="147"/>
+        <location filename="../pages/profiles.py" line="147" />
         <source>PROFILES</source>
         <translation>板载配置</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="157"/>
+        <location filename="../pages/profiles.py" line="157" />
         <source>Onboard memory</source>
         <translation>板载配置管理</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="160"/>
+        <location filename="../pages/profiles.py" line="160" />
         <source>These 5 profiles live on the mouse and work on any computer. G9 switches between the included ones.</source>
         <translation>这 5 个配置文件保存在鼠标上，可在任何电脑上使用。G9 键可在包含的配置之间切换。</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="168"/>
+        <location filename="../pages/profiles.py" line="168" />
         <source>Device</source>
         <translation>鼠标设备信息</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="173"/>
+        <location filename="../pages/profiles.py" line="173" />
         <source>Backups</source>
         <translation>板载数据备份</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="174"/>
+        <location filename="../pages/profiles.py" line="174" />
         <source>A full backup is taken automatically before the first change each session.</source>
         <translation>每次打开应用并在首次修改前，程序都会自动为鼠标内存创建完整镜像备份。</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="177"/>
+        <location filename="../pages/profiles.py" line="177" />
         <source>Back up now</source>
         <translation>立即创建完整备份</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="178"/>
+        <location filename="../pages/profiles.py" line="178" />
         <source>Restore a backup…</source>
         <translation>从备份文件恢复…</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="179"/>
+        <location filename="../pages/profiles.py" line="179" />
         <source>Open backups folder</source>
         <translation>打开备份文件目录</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="194"/>
+        <location filename="../pages/profiles.py" line="194" />
         <source>{name}
 Firmware {fw}
 Profile format {format}, {sectors} × {size} B onboard memory</source>
@@ -1870,43 +1893,43 @@ Profile format {format}, {sectors} × {size} B onboard memory</source>
 配置格式 {format}，板载内存 {sectors} × {size} 字节</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="201"/>
+        <location filename="../pages/profiles.py" line="201" />
         <source>Backing up…</source>
         <translation>正在备份板载内存…</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="203"/>
-        <location filename="../pages/profiles.py" line="217"/>
+        <location filename="../pages/profiles.py" line="203" />
+        <location filename="../pages/profiles.py" line="217" />
         <source>Failed: {error}</source>
         <translation>操作失败：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="203"/>
+        <location filename="../pages/profiles.py" line="203" />
         <source>Saved {path}</source>
         <translation>已成功保存备份至 {path}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="207"/>
+        <location filename="../pages/profiles.py" line="207" />
         <source>Restore backup</source>
         <translation>恢复配置备份</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="211"/>
+        <location filename="../pages/profiles.py" line="211" />
         <source>Write this backup to the mouse? A backup of the current state is taken first.</source>
         <translation>是否将此备份写入鼠标板载内存？写入前会自动为当前状态再创建一份安全备份。</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="214"/>
+        <location filename="../pages/profiles.py" line="214" />
         <source>Restoring…</source>
         <translation>正在恢复到鼠标…</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="219"/>
+        <location filename="../pages/profiles.py" line="219" />
         <source>Restored {count} sector(s)</source>
         <translation>已成功恢复 {count} 个内存扇区</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="221"/>
+        <location filename="../pages/profiles.py" line="221" />
         <source>The mouse already matches that backup</source>
         <translation>鼠标板载数据与该备份完全一致，无需重复写入</translation>
     </message>
@@ -1914,13 +1937,13 @@ Profile format {format}, {sectors} × {size} B onboard memory</source>
 <context>
     <name>Recorder</name>
     <message>
-        <location filename="../pages/macros.py" line="25"/>
-        <location filename="../pages/macros.py" line="33"/>
+        <location filename="../pages/macros.py" line="25" />
+        <location filename="../pages/macros.py" line="33" />
         <source>●  Record keys</source>
         <translation>●  录制按键</translation>
     </message>
     <message>
-        <location filename="../pages/macros.py" line="33"/>
+        <location filename="../pages/macros.py" line="33" />
         <source>■  Stop recording (Esc)</source>
         <translation>■  停止录制 (Esc)</translation>
     </message>
@@ -1928,365 +1951,712 @@ Profile format {format}, {sectors} × {size} B onboard memory</source>
 <context>
     <name>RuleCard</name>
     <message>
-        <location filename="../pages/games.py" line="27"/>
+        <location filename="../pages/games.py" line="27" />
         <source>ACTIVE</source>
         <translation>已激活</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="32"/>
+        <location filename="../pages/games.py" line="32" />
         <source>Turn this rule on or off</source>
         <translation>启用或停用此规则</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="46"/>
+        <location filename="../pages/games.py" line="46" />
         <source>Edit</source>
         <translation>编辑</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="49"/>
+        <location filename="../pages/games.py" line="49" />
         <source>Check this rule earlier</source>
         <translation>提高匹配优先级（上移）</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="50"/>
+        <location filename="../pages/games.py" line="50" />
         <source>Check this rule later</source>
         <translation>降低匹配优先级（下移）</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="57"/>
+        <location filename="../pages/games.py" line="57" />
         <source>Delete</source>
         <translation>删除</translation>
     </message>
 </context>
 <context>
+    <name>ScriptsPage</name>
+    <message>
+        <location filename="../pages/scripts.py" line="25" />
+        <source>Log every event</source>
+        <translation>记录所有按键事件</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="35" />
+        <source>Sniper DPI while G6 is held</source>
+        <translation>按住 G6 时切换狙击 DPI</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="48" />
+        <source>Back = Copy, Shift + Back = Paste</source>
+        <translation>后退键 = 复制，Shift + 后退键 = 粘贴</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="63" />
+        <source>G7 / G8 step DPI stages</source>
+        <translation>G7 / G8 切换 DPI 档位</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="77" />
+        <source>Observe buttons, modifiers &amp; timing</source>
+        <translation>监测按键、修饰键与按住时长</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="114" />
+        <source>OnEvent(event, arg, family)   called for every event below
+  PROFILE_ACTIVATED / PROFILE_DEACTIVATED   arg = 0
+  MOUSE_BUTTON_PRESSED / MOUSE_BUTTON_RELEASED   arg = 1..11, family = "mouse"
+  G502 button numbers (OnEvent):
+    1 G1 Left · 2 G2 Right · 3 G3 Middle · 4 G4 Back · 5 G5 Forward
+    6 G6 Sniper · 7 G7 · 8 G8 · 9 G9 · 10 Tilt right · 11 Tilt left
+  Button 1 (Left click) only arrives after EnablePrimaryMouseButtonEvents(true).
+  Buttons keep their onboard action unless set to Disabled on Assignments.
+
+Logging &amp; time
+  OutputLogMessage(fmt, ...)    string.format-style, shown in the log below
+  OutputDebugMessage(fmt, ...)  alias of OutputLogMessage
+  ClearLog()
+  Sleep(ms)                     blocks this script only (cancelled on stop)
+  GetRunningTime()              ms since this script loaded
+  GetDate([fmt])                strftime-style timestamp
+
+Mouse
+  PressMouseButton(n) · ReleaseMouseButton(n) · PressAndReleaseMouseButton(n)
+    G HUB button numbers: 1 left · 2 middle · 3 right · 4 back · 5 forward
+  IsMouseButtonPressed(n)
+    1 left · 2 middle · 3 right · 4 back · 5 forward · 6..11 G6..G11
+  MoveMouseWheel(clicks)        negative scrolls down
+  MoveMouseRelative(dx, dy)
+  MoveMouseTo(x, y)             0..65535 across the display layout
+  GetMousePosition()            -&gt; x, y  (0..65535; Hyprland IPC supported)
+  EnablePrimaryMouseButtonEvents(true|false)
+
+Keyboard
+  PressKey(k, ...) · ReleaseKey(k, ...) · PressAndReleaseKey(k, ...)
+  IsModifierPressed("shift"|"ctrl"|"alt"|"gui"|"lshift"…)
+  IsKeyLockOn("capslock"|"numlock"|"scrolllock")
+  Key names: a-z 0-9 f1-f24 lctrl rctrl lshift rshift lalt ralt lgui rgui
+             enter escape tab space backspace delete insert home end pageup
+             pagedown up down left right capslock numpad0-9 … (or KEY_*)
+
+Macros &amp; M-keys
+  PlayMacro("name")             runs a saved macro from Macros and waits
+  AbortMacro()
+  GetMKeyState() · SetMKeyState(1..3)
+
+G502 Hub extras (not in G HUB)
+  SetDPI(n) · NextDPI() · PrevDPI() · GetDPI()
+  SetProfile(slot_or_name)      slot 1..5 or profile name
+  RunCommand("sh command")
+
+Runtime &amp; sandbox
+  Lua scripts always run in G502 Hub on your PC (not in mouse onboard memory).
+  Sandboxed Lua 5.3: no io, require, package, debug or os.execute; 64 MB memory
+  limit; runaway loops stop cleanly on profile switch, edit or Stop.</source>
+        <translation>OnEvent(event, arg, family)   事件入口函数，所有事件按顺序投递
+  PROFILE_ACTIVATED / PROFILE_DEACTIVATED   arg = 0（配置槽位激活 / 切出）
+  MOUSE_BUTTON_PRESSED / MOUSE_BUTTON_RELEASED   arg = 1..11, family = "mouse"
+  G502 按键编号（OnEvent 的 arg）：
+    1 G1 左键 · 2 G2 右键 · 3 G3 中键 · 4 G4 后退 · 5 G5 前进
+    6 G6 狙击键 · 7 G7 · 8 G8 · 9 G9 · 10 滚轮右倾 · 11 滚轮左倾
+  按键 1（左键）默认不触发事件，需先调用 EnablePrimaryMouseButtonEvents(true)。
+  按键会保留原有板载功能；若仅用于 Lua，请在「按键分配」中将其设为禁用。
+
+日志与时间
+  OutputLogMessage(fmt, ...)    按 string.format 格式化并输出到下方日志框
+  OutputDebugMessage(fmt, ...)  OutputLogMessage 的别名
+  ClearLog()                    清空日志
+  Sleep(ms)                     仅阻塞当前脚本线程（停止脚本时立即中断）
+  GetRunningTime()              返回脚本加载至今的毫秒数
+  GetDate([fmt])                按 strftime 格式返回本地时间
+
+鼠标控制
+  PressMouseButton(n) · ReleaseMouseButton(n) · PressAndReleaseMouseButton(n)
+    G HUB 按键编号：1 左键 · 2 中键 · 3 右键 · 4 后退 · 5 前进
+  IsMouseButtonPressed(n)
+    1 左键 · 2 中键 · 3 右键 · 4 后退 · 5 前进 · 6..11 对应 G6..G11
+  MoveMouseWheel(clicks)        负值向下滚动
+  MoveMouseRelative(dx, dy)     相对移动光标
+  MoveMouseTo(x, y)             绝对移动（0..65535 覆盖整个桌面布局）
+  GetMousePosition()            -&gt; x, y（0..65535；支持 Hyprland IPC）
+  EnablePrimaryMouseButtonEvents(true|false)
+
+键盘控制
+  PressKey(k, ...) · ReleaseKey(k, ...) · PressAndReleaseKey(k, ...)
+  IsModifierPressed("shift"|"ctrl"|"alt"|"gui"|"lshift"…)
+  IsKeyLockOn("capslock"|"numlock"|"scrolllock")
+  键名示例：a-z 0-9 f1-f24 lctrl rctrl lshift rshift lalt ralt lgui rgui
+           enter escape tab space backspace delete insert home end pageup
+           pagedown up down left right capslock numpad0-9 …（也支持 KEY_*）
+
+宏与 M 键
+  PlayMacro("name")             按名称或 ID 运行「宏编辑」中的宏并等待结束
+  AbortMacro()                  中止 Lua 启动的宏
+  GetMKeyState() · SetMKeyState(1..3)
+
+G502 Hub 扩展 API（超越原版 G HUB）
+  SetDPI(n) · NextDPI() · PrevDPI() · GetDPI()
+  SetProfile(slot_or_name)      按槽位号 1..5 或配置名称切换板载槽位
+  RunCommand("sh command")      执行 Shell 命令
+
+运行方式与沙盒安全
+  Lua 脚本固定在电脑端的 G502 Hub 中运行（不写入鼠标板载内存）。
+  Lua 5.3 沙盒环境：禁用 io、require、package、debug 与 os.execute；内存上限 64 MB；
+  切换配置、编辑代码或点击停止时，死循环会被指令钩子安全终止并自动释放已按下的键。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="353" />
+        <source>SCRIPTS</source>
+        <translation>Lua 脚本</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="366" />
+        <source>Lua scripts</source>
+        <translation>Lua 脚本</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="370" />
+        <source>G HUB-style Lua 5.3 scripts, one per onboard profile slot. Scripts always run in G502 Hub (not saved on the mouse) and switch automatically with your active profile while the app is running.</source>
+        <translation>兼容罗技 G HUB 风格的 Lua 5.3 脚本，每个板载配置槽位可独立绑定一份。脚本固定由 G502 Hub 在电脑后台运行（无法写入鼠标板载内存），并在应用运行期间随当前激活的配置槽位自动切换。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="376" />
+        <source>Profile slot</source>
+        <translation>板载配置槽位</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="381" />
+        <source>Enable Lua script for this profile</source>
+        <translation>为此配置槽位启用 Lua 脚本</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="386" />
+        <source>Apply &amp; reload</source>
+        <translation>应用并重载</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="390" />
+        <source>Stop &amp; release</source>
+        <translation>停止并释放按键</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="391" />
+        <source>Stop the running script and release any virtual keys it held</source>
+        <translation>停止当前运行的脚本，并释放其按住的所有虚拟键盘/鼠标按键</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="397" />
+        <source>Status</source>
+        <translation>运行状态</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="408" />
+        <source>Tools</source>
+        <translation>工具与示例</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="410" />
+        <source>Insert example…</source>
+        <translation>插入示例脚本…</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="416" />
+        <source>Import from .lua / .xml…</source>
+        <translation>导入脚本（.lua / .xml）…</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="420" />
+        <source>API reference…</source>
+        <translation>API 参考文档…</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="425" />
+        <source>Tip: buttons keep their normal onboard action while a script observes them. To make a button trigger Lua only, set it to Disabled under Assignments.</source>
+        <translation>提示：脚本监听按键时，鼠标按键仍会保留原有的板载功能。若希望某个按键仅触发 Lua 脚本而不触发原功能，请在「按键分配」中将其设为「禁用」。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="455" />
+        <source>-- Define OnEvent(event, arg, family) here, or pick an example on the left.</source>
+        <translation>-- 在此编写 OnEvent(event, arg, family)，或从左侧下拉菜单插入示例脚本。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="466" />
+        <source>Script log</source>
+        <translation>脚本输出日志</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="468" />
+        <source>Clear</source>
+        <translation>清空</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="511" />
+        <source>Profile {n}</source>
+        <translation>配置 {n}</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="512" />
+        <source>active</source>
+        <translation>当前激活</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="513" />
+        <source>Slot {slot}: {name}{active}</source>
+        <translation>槽位 {slot}：{name}{active}</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="446" />
+        <location filename="../pages/scripts.py" line="590" />
+        <source>Ln {line}, Col {col}</source>
+        <translation>第 {line} 行，第 {col} 列</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="596" />
+        <source>Import Lua script</source>
+        <translation>导入 Lua 脚本</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="598" />
+        <source>Lua &amp; Logitech XML (*.lua *.xml);;All files (*)</source>
+        <translation>Lua 与罗技 XML 文件 (*.lua *.xml);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="605" />
+        <source>Couldn't import script: {error}</source>
+        <translation>无法导入脚本：{error}</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="610" />
+        <source>Replace current script?</source>
+        <translation>替换当前脚本？</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="611" />
+        <source>Replace the script in this slot with the imported one?</source>
+        <translation>是否用导入的脚本替换当前槽位中的脚本？</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="617" />
+        <source>Imported Lua script from {name}</source>
+        <translation>已从 {name} 导入 Lua 脚本</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="641" />
+        <source>lupa (Lua 5.3 runtime) is not installed. Install python-lupa or pip install lupa.</source>
+        <translation>未安装 lupa（Lua 5.3 运行时）。请安装 python-lupa 或执行 pip install lupa。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="642" />
+        <source>Lua runtime missing</source>
+        <translation>缺少 Lua 运行时</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="645" />
+        <source>Syntax error</source>
+        <translation>语法错误</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="648" />
+        <source>Load error</source>
+        <translation>加载失败</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="649" />
+        <source>✗ Script failed to load: {error}</source>
+        <translation>✗ 脚本加载失败：{error}</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="651" />
+        <source>Empty</source>
+        <translation>空脚本</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="652" />
+        <source>No script yet. Pick an example or define OnEvent(event, arg).</source>
+        <translation>尚未编写脚本。可从左侧插入示例，或直接定义 OnEvent(event, arg)。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="654" />
+        <source>Syntax OK (disabled)</source>
+        <translation>语法正常（未启用）</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="655" />
+        <source>✓ Syntax OK. Disabled — tick the checkbox above to enable it.</source>
+        <translation>✓ 语法检查通过。当前未启用，勾选上方复选框即可生效。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="657" />
+        <source>Running</source>
+        <translation>运行中</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="658" />
+        <source>✓ Running for this active profile slot.</source>
+        <translation>✓ 正在为当前激活的配置槽位运行。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="660" />
+        <source>Syntax OK</source>
+        <translation>语法正常</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="661" />
+        <source>✓ Syntax OK. Will run automatically when this profile slot is active.</source>
+        <translation>✓ 语法检查通过。切换到此配置槽位后将自动运行。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="665" />
+        <source>Note: IsModifierPressed() needs read access to /dev/input/event* (input group).</source>
+        <translation>提示：使用 IsModifierPressed() 监听全局修饰键需要 /dev/input/event* 读取权限（将当前用户加入 input 用户组后重新登录）。</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="680" />
+        <source>Lua API reference</source>
+        <translation>Lua API 参考文档</translation>
+    </message>
+    <message>
+        <location filename="../pages/scripts.py" line="692" />
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
     <name>SensitivityPage</name>
     <message>
-        <location filename="../pages/sensitivity.py" line="161"/>
+        <location filename="../pages/sensitivity.py" line="161" />
         <source>SENSITIVITY</source>
         <translation>灵敏度 (DPI)</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="165"/>
+        <location filename="../pages/sensitivity.py" line="165" />
         <source>Sensitivity</source>
         <translation>灵敏度设置</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="168"/>
+        <location filename="../pages/sensitivity.py" line="168" />
         <source>Up to 5 DPI levels. G7/G8 step through them by default; the sniper level applies while DPI shift is held.</source>
         <translation>最多支持 5 个 DPI 档位。默认通过 G7/G8 键逐档增减；按住 DPI 切换键（大拇指狙击键）时将临时启用该切换档位。</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="176"/>
+        <location filename="../pages/sensitivity.py" line="176" />
         <source>DPI levels</source>
         <translation>DPI 档位列表</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="186"/>
+        <location filename="../pages/sensitivity.py" line="186" />
         <source>+  Add level</source>
         <translation>+  添加 DPI 档位</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="192"/>
+        <location filename="../pages/sensitivity.py" line="192" />
         <source>Report rate</source>
         <translation>回报速率 (Hz)</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="196"/>
+        <location filename="../pages/sensitivity.py" line="196" />
         <source>1000 Hz is the most responsive. Lower rates use slightly less CPU.</source>
         <translation>1000 Hz 具有最佳的超低延迟与跟手响应。较低的回报率能略微降低 CPU 占用。</translation>
     </message>
     <message>
-        <location filename="../pages/sensitivity.py" line="256"/>
-        <source>No button is set to DPI shift in this profile, so the sniper level isn&apos;t used. Assign DPI shift to G6 under Assignments.</source>
+        <location filename="../pages/sensitivity.py" line="256" />
+        <source>No button is set to DPI shift in this profile, so the sniper level isn't used. Assign DPI shift to G6 under Assignments.</source>
         <translation>当前配置未分配 DPI 切换键，因此该切换档位不会被触发。可在“按键分配”页面将 G6（狙击键）分配为 DPI 切换。</translation>
     </message>
 </context>
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settings.py" line="23"/>
+        <location filename="../pages/settings.py" line="23" />
         <source>SETTINGS</source>
         <translation>系统设置</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="28"/>
+        <location filename="../pages/settings.py" line="28" />
         <source>Settings</source>
         <translation>常规设置</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="33"/>
+        <location filename="../pages/settings.py" line="33" />
         <source>Language</source>
         <translation>界面语言 (Language)</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="44"/>
+        <location filename="../pages/settings.py" line="44" />
         <source>Restart required. Please quit G502 Hub from the tray menu and open it again to apply.</source>
         <translation>需要重启生效。请在系统托盘菜单中选择退出 G502 Hub，然后重新打开软件以应用新语言。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="48"/>
+        <location filename="../pages/settings.py" line="48" />
         <source>Startup</source>
         <translation>开机自启与托盘</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="49"/>
+        <location filename="../pages/settings.py" line="49" />
         <source>Start G502 Hub when I log in (in the tray)</source>
         <translation>登录系统时自动启动 G502 Hub（后台托盘常驻）</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="53"/>
+        <location filename="../pages/settings.py" line="53" />
         <source>Keep running in the tray when I close the window</source>
         <translation>关闭主窗口时保持在系统托盘运行</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="57"/>
-        <source>Game rules, macros run by the app, live lighting and the DPI popup only work while G502 Hub runs. Settings saved on the mouse work either way.</source>
-        <translation>情景规则、电脑端宏指令、屏幕/音乐实时联动灯效及 DPI 悬浮弹窗仅在 G502 Hub 后台运行时生效；鼠标板载的按键映射和灵敏度设置随时可用。</translation>
+        <location filename="../pages/settings.py" line="57" />
+        <source>Game rules, Lua scripts, macros run by the app, live lighting and the DPI popup only work while G502 Hub runs. Settings saved on the mouse work either way.</source>
+        <translation>游戏联动规则、Lua 脚本、软件运行宏、实时动态灯效及 DPI 弹窗提示仅在 G502 Hub 运行期间生效；保存在鼠标板载内存中的设置则不受影响。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="61"/>
+        <location filename="../pages/settings.py" line="61" />
         <source>Updates</source>
         <translation>软件更新</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="68"/>
-        <source>What&apos;s new</source>
+        <location filename="../pages/settings.py" line="68" />
+        <source>What's new</source>
         <translation>更新内容</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="73"/>
+        <location filename="../pages/settings.py" line="73" />
         <source>Check for updates once a day</source>
         <translation>每天自动检查一次更新</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="77"/>
+        <location filename="../pages/settings.py" line="77" />
         <source>Asks GitHub for the latest release. Nothing else is sent.</source>
         <translation>仅向 GitHub 查询最新版本，不会发送任何其他信息。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="82"/>
+        <location filename="../pages/settings.py" line="82" />
         <source>On-screen popup</source>
         <translation>屏幕悬浮提示 (OSD)</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="83"/>
+        <location filename="../pages/settings.py" line="83" />
         <source>Show DPI and profile changes on screen</source>
         <translation>在屏幕上弹出 DPI 和配置切换提示</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="88"/>
+        <location filename="../pages/settings.py" line="88" />
         <source>Mouse picture</source>
         <translation>鼠标外观展示图</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="99"/>
+        <location filename="../pages/settings.py" line="99" />
         <source>Device access</source>
         <translation>设备访问权限 (udev 规则)</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="102"/>
-        <location filename="../pages/settings.py" line="218"/>
+        <location filename="../pages/settings.py" line="102" />
+        <location filename="../pages/settings.py" line="218" />
         <source>Allow access (asks for your password)</source>
         <translation>授权访问权限（需要管理员密码）</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="108"/>
+        <location filename="../pages/settings.py" line="108" />
         <source>Game integrations</source>
         <translation>游戏事件原生联动 (GSI)</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="109"/>
+        <location filename="../pages/settings.py" line="109" />
         <source>Used by rules with “Game-driven” lighting (Games &amp; apps).</source>
         <translation>用于在“游戏与应用”规则中设置了“游戏事件原生联动”的灯效联动。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="118"/>
+        <location filename="../pages/settings.py" line="118" />
         <source>Restart the game after setting this up. Dota 2 also needs -gamestateintegration in its Steam launch options.</source>
         <translation>配置后请重启游戏生效。Dota 2 还需要在 Steam 启动项中添加 -gamestateintegration 参数。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="122"/>
+        <location filename="../pages/settings.py" line="122" />
         <source>LIGHTSYNC bridge for Proton games</source>
         <translation>Proton 游戏 LIGHTSYNC 驱动桥接</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="123"/>
-        <source>Windows games with Logitech lighting (like Uncharted, The Last of Us or GTA V) can drive the mouse through Proton, like with G HUB on Windows. Turn it on per game; it adds a small LogitechLed.dll to that game&apos;s Proton prefix, nothing in the game itself.</source>
+        <location filename="../pages/settings.py" line="123" />
+        <source>Windows games with Logitech lighting (like Uncharted, The Last of Us or GTA V) can drive the mouse through Proton, like with G HUB on Windows. Turn it on per game; it adds a small LogitechLed.dll to that game's Proton prefix, nothing in the game itself.</source>
         <translation>让支持罗技官方灯效的 Windows 游戏（如神海、最后生还者、GTA V 等）在 Linux Proton 环境下也能像在 Windows G HUB 下一样驱动鼠标发光。按游戏开启；它会在对应游戏的 Proton 容器中注入一个轻量的 LogitechLed.dll，不会改动游戏本体。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="142"/>
-        <location filename="../pages/settings.py" line="196"/>
+        <location filename="../pages/settings.py" line="142" />
+        <location filename="../pages/settings.py" line="196" />
         <source>Restart G502 Hub?</source>
         <translation>重启 G502 Hub？</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="143"/>
+        <location filename="../pages/settings.py" line="143" />
         <source>The new language shows after a restart. Restart now?</source>
         <translation>新的界面语言将在重启后生效。是否立即重启？</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="150"/>
+        <location filename="../pages/settings.py" line="150" />
         <source>Checking for updates…</source>
         <translation>正在检查更新…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="152"/>
+        <location filename="../pages/settings.py" line="152" />
         <source>Updating…</source>
         <translation>正在更新…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="154"/>
+        <location filename="../pages/settings.py" line="154" />
         <source>G502 Hub {version} is installed. Restart G502 Hub to use it.</source>
         <translation>G502 Hub {version} 已安装，重启 G502 Hub 后生效。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="156"/>
-        <source>Couldn&apos;t update: {error}</source>
+        <location filename="../pages/settings.py" line="156" />
+        <source>Couldn't update: {error}</source>
         <translation>更新失败：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="158"/>
+        <location filename="../pages/settings.py" line="158" />
         <source>G502 Hub {version} is out (you have {current}).</source>
         <translation>G502 Hub {version} 已发布（当前版本 {current}）。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="160"/>
+        <location filename="../pages/settings.py" line="160" />
         <source>Update it with your package manager or AUR helper, e.g. yay -Syu.</source>
         <translation>请使用系统包管理器或 AUR 助手更新，例如 yay -Syu。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="162"/>
+        <location filename="../pages/settings.py" line="162" />
         <source>Run git pull in {path} to update.</source>
         <translation>请在 {path} 中运行 git pull 进行更新。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="164"/>
-        <source>Couldn&apos;t check for updates: {error}</source>
+        <location filename="../pages/settings.py" line="164" />
+        <source>Couldn't check for updates: {error}</source>
         <translation>检查更新失败：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="166"/>
+        <location filename="../pages/settings.py" line="166" />
         <source>G502 Hub {version} is the latest version.</source>
         <translation>G502 Hub {version} 已是最新版本。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="168"/>
+        <location filename="../pages/settings.py" line="168" />
         <source>You have G502 Hub {version}.</source>
         <translation>当前版本：G502 Hub {version}。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="171"/>
+        <location filename="../pages/settings.py" line="171" />
         <source>Restart now</source>
         <translation>立即重启</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="173"/>
+        <location filename="../pages/settings.py" line="173" />
         <source>Update now</source>
         <translation>立即更新</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="175"/>
+        <location filename="../pages/settings.py" line="175" />
         <source>Check now</source>
         <translation>立即检查</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="197"/>
+        <location filename="../pages/settings.py" line="197" />
         <source>G502 Hub {version} is installed. Restart now to use it?</source>
         <translation>G502 Hub {version} 已安装。是否立即重启以使用新版本？</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="203"/>
-        <source>Logitech&apos;s product photo of the G502 HERO. It&apos;s their image, so G502 Hub doesn&apos;t include it: it was downloaded from logitechg.com the first time the app started, and is kept in {path}.</source>
+        <location filename="../pages/settings.py" line="203" />
+        <source>Logitech's product photo of the G502 HERO. It's their image, so G502 Hub doesn't include it: it was downloaded from logitechg.com the first time the app started, and is kept in {path}.</source>
         <translation>罗技 G502 HERO 官方外观图。版权归罗技所有，本程序未直接打包内置：首次启动时已从 logitechg.com 自动下载，并缓存在 {path}。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="206"/>
+        <location filename="../pages/settings.py" line="206" />
         <source>Downloading…</source>
         <translation>正在下载中…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="206"/>
+        <location filename="../pages/settings.py" line="206" />
         <source>Download it again</source>
         <translation>重新下载外观图</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="212"/>
+        <location filename="../pages/settings.py" line="212" />
         <source>Your user can configure the mouse without root.</source>
         <translation>当前用户已正确配置 udev 规则，拥有免 Root 访问权限。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="213"/>
+        <location filename="../pages/settings.py" line="213" />
         <source>The permission rule is from an older version. Update it so macros run by the app can always type.</source>
         <translation>检测到系统中安装的是旧版权限规则。建议更新，以保证应用端宏指令能正常模拟键盘击键。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="215"/>
-        <source>The permission rule isn&apos;t installed, so the app can&apos;t open the mouse.</source>
+        <location filename="../pages/settings.py" line="215" />
+        <source>The permission rule isn't installed, so the app can't open the mouse.</source>
         <translation>尚未安装 udev 权限规则，应用无法直接打开鼠标设备。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="217"/>
+        <location filename="../pages/settings.py" line="217" />
         <source>Update the rule (asks for your password)</source>
         <translation>更新权限规则（需要管理员密码）</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="231"/>
+        <location filename="../pages/settings.py" line="231" />
         <source>CS2 and Dota 2 live lighting: neither game is installed.</source>
         <translation>CS2 与 Dota 2 联动：未检测到这两款游戏的安装目录。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="237"/>
+        <location filename="../pages/settings.py" line="237" />
         <source>✓ set up</source>
         <translation>✓ 已配置</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="237"/>
+        <location filename="../pages/settings.py" line="237" />
         <source>not set up</source>
         <translation>未配置</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="240"/>
+        <location filename="../pages/settings.py" line="240" />
         <source>CS2 and Dota 2 live lighting: {state}.</source>
         <translation>CS2 与 Dota 2 实时联动状态：{state}。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="242"/>
+        <location filename="../pages/settings.py" line="242" />
         <source>Remove CS2 / Dota 2 setup</source>
         <translation>清除 CS2 / Dota 2 联动配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="242"/>
+        <location filename="../pages/settings.py" line="242" />
         <source>Set up CS2 / Dota 2 lighting</source>
         <translation>一键配置 CS2 / Dota 2 联动</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="254"/>
-        <source>Couldn&apos;t change the game config: {error}</source>
+        <location filename="../pages/settings.py" line="254" />
+        <source>Couldn't change the game config: {error}</source>
         <translation>无法修改游戏配置文件：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="267"/>
+        <location filename="../pages/settings.py" line="267" />
         <source>Not available: {error}</source>
         <translation>当前不可用：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="270"/>
+        <location filename="../pages/settings.py" line="270" />
         <source>No Proton games found yet. Run a Windows game through Steam once, then come back here.</source>
         <translation>尚未检测到运行过的 Proton 游戏容器。请先通过 Steam 运行一次 Windows 游戏后再返回此处。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="275"/>
-        <source>The bridge DLL isn&apos;t built in this copy yet: install lld (sudo pacman -S lld) and run bridge/logitechled/build.sh.</source>
+        <location filename="../pages/settings.py" line="275" />
+        <source>The bridge DLL isn't built in this copy yet: install lld (sudo pacman -S lld) and run bridge/logitechled/build.sh.</source>
         <translation>桥接 DLL 尚未在此副本中构建：请安装 lld (sudo pacman -S lld) 并运行 bridge/logitechled/build.sh。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="282"/>
+        <location filename="../pages/settings.py" line="282" />
         <source>Turn off</source>
         <translation>停用</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="282"/>
+        <location filename="../pages/settings.py" line="282" />
         <source>Turn on</source>
         <translation>启用</translation>
     </message>
@@ -2294,122 +2664,122 @@ Profile format {format}, {sectors} × {size} B onboard memory</source>
 <context>
     <name>SlotCard</name>
     <message>
-        <location filename="../pages/profiles.py" line="22"/>
+        <location filename="../pages/profiles.py" line="22" />
         <source>Slot {slot}</source>
         <translation>槽位 {slot}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="24"/>
+        <location filename="../pages/profiles.py" line="24" />
         <source>ACTIVE</source>
         <translation>已激活</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="29"/>
+        <location filename="../pages/profiles.py" line="29" />
         <source>Profile {slot}</source>
         <translation>配置文件 {slot}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="40"/>
+        <location filename="../pages/profiles.py" line="40" />
         <source>DPI</source>
         <translation>DPI 指示灯</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="40"/>
+        <location filename="../pages/profiles.py" line="40" />
         <source>Logo</source>
         <translation>LOGO 灯</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="51"/>
+        <location filename="../pages/profiles.py" line="51" />
         <source>Included when G9 cycles profiles</source>
         <translation>使用 G9 键循环切换时包含此配置</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="55"/>
+        <location filename="../pages/profiles.py" line="55" />
         <source>Activate</source>
         <translation>激活此槽位</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="59"/>
+        <location filename="../pages/profiles.py" line="59" />
         <source>More  ▾</source>
         <translation>更多选项  ▾</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="61"/>
+        <location filename="../pages/profiles.py" line="61" />
         <source>Export to a file…</source>
         <translation>导出到文件…</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="62"/>
+        <location filename="../pages/profiles.py" line="62" />
         <source>Import from a file…</source>
         <translation>从文件导入…</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="64"/>
+        <location filename="../pages/profiles.py" line="64" />
         <source>Reset to factory profile</source>
         <translation>恢复出厂预设配置</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="65"/>
+        <location filename="../pages/profiles.py" line="65" />
         <source>Copy this profile to</source>
         <translation>复制此配置到</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="68"/>
+        <location filename="../pages/profiles.py" line="68" />
         <source>Slot {other}</source>
         <translation>槽位 {other}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="83"/>
+        <location filename="../pages/profiles.py" line="83" />
         <source>Export profile</source>
         <translation>导出配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="93"/>
-        <source>Couldn&apos;t save the file: {error}</source>
+        <location filename="../pages/profiles.py" line="93" />
+        <source>Couldn't save the file: {error}</source>
         <translation>无法保存文件：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="95"/>
+        <location filename="../pages/profiles.py" line="95" />
         <source>Exported slot {slot} to {path}</source>
         <translation>已将槽位 {slot} 导出至 {path}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="98"/>
+        <location filename="../pages/profiles.py" line="98" />
         <source>Import profile</source>
         <translation>导入配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="106"/>
-        <source>Couldn&apos;t import {filename}: {error}</source>
+        <location filename="../pages/profiles.py" line="106" />
+        <source>Couldn't import {filename}: {error}</source>
         <translation>无法导入 {filename}：{error}</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="109"/>
-        <source>Replace slot {slot} with &quot;{name}&quot;? Your backup keeps the current one.</source>
+        <location filename="../pages/profiles.py" line="109" />
+        <source>Replace slot {slot} with "{name}"? Your backup keeps the current one.</source>
         <translation>是否使用“{name}”覆盖槽位 {slot}？备份中仍会保留当前配置。</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="116"/>
+        <location filename="../pages/profiles.py" line="116" />
         <source>Replace slot {slot} with its factory profile? Your backup keeps the current one.</source>
         <translation>是否将槽位 {slot} 恢复为出厂预设配置？备份中仍会保留当前配置。</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="117"/>
+        <location filename="../pages/profiles.py" line="117" />
         <source>Reset slot</source>
         <translation>重置槽位</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="121"/>
+        <location filename="../pages/profiles.py" line="121" />
         <source>Overwrite slot {target} with slot {slot}?</source>
         <translation>是否使用槽位 {slot} 覆盖槽位 {target}？</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="122"/>
+        <location filename="../pages/profiles.py" line="122" />
         <source>Copy profile</source>
         <translation>复制配置文件</translation>
     </message>
     <message>
-        <location filename="../pages/profiles.py" line="137"/>
+        <location filename="../pages/profiles.py" line="137" />
         <source>custom</source>
         <translation>自定义</translation>
     </message>

@@ -16,6 +16,7 @@ from ..keylabels import KeyLabels
 from . import system, theme
 from .i18n import setup_translation
 from .live import LiveLighting, effect_name
+from .lua_engine import LuaEngine
 from .macro_engine import MacroEngine
 from .mouse_view import MouseView
 from .pages.about import AboutPage
@@ -24,6 +25,7 @@ from .pages.games import GamesPage
 from .pages.lighting import LightingPage
 from .pages.macros import MacrosPage
 from .pages.profiles import ProfilesPage
+from .pages.scripts import ScriptsPage
 from .pages.sensitivity import SensitivityPage
 from .pages.settings import SettingsPage
 from .rules_engine import RulesEngine
@@ -64,6 +66,7 @@ class MainWindow(QMainWindow):
         self.rules = RulesEngine(self.state, self.live)
         self.keylabels = KeyLabels()
         self.macros = MacroEngine(self.state, self.keylabels)
+        self.lua = LuaEngine(self.state, self.macros)
         self.view = MouseView()
         self.updates = Updates(self)
         self._shown_slot = None
@@ -83,8 +86,8 @@ class MainWindow(QMainWindow):
 
         args = (self.state, self.view, self.keylabels)
         self.pages = [LightingPage(*args, self.live), AssignmentsPage(*args, self.macros), SensitivityPage(*args),
-                      ProfilesPage(*args), MacrosPage(*args, self.macros), GamesPage(*args, self.rules),
-                      SettingsPage(*args, self.updates), AboutPage(*args)]
+                      ProfilesPage(*args), MacrosPage(*args, self.macros), ScriptsPage(*args, self.lua),
+                      GamesPage(*args, self.rules), SettingsPage(*args, self.updates), AboutPage(*args)]
         bottom = {SettingsPage, AboutPage}  # pinned to the bottom of the rail, like G HUB's gear
 
         rail = QWidget()
@@ -223,6 +226,7 @@ class MainWindow(QMainWindow):
             self._resumed = True
             self.live.resume()
             self.macros.sync()
+            self.lua.sync()
 
     def _active_changed(self):
         self._show_osd()
@@ -234,7 +238,7 @@ class MainWindow(QMainWindow):
             self.page.refresh()
 
     def _profile_edited(self, slot):
-        if slot == self.state.active_slot or isinstance(self.page, ProfilesPage):
+        if slot == self.state.active_slot or isinstance(self.page, (ProfilesPage, ScriptsPage)):
             self.page.refresh()
         self._fill_profile_box()
 
@@ -350,6 +354,7 @@ class MainWindow(QMainWindow):
 
     def quit(self):
         self.rules.stop()
+        self.lua.shutdown()
         self.macros.shutdown()
         self.live.shutdown()  # the saved lighting comes back; a live effect resumes next start
         self.state.shutdown()
