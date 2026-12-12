@@ -1,14 +1,25 @@
 # G502 Hub
 
-**An unofficial G HUB alternative for the Logitech G502 HERO, on Linux.**
+**An unofficial G HUB alternative for Logitech G502 mice, on Linux:** the G502 HERO,
+G502 Proteus Spectrum and G502 X LIGHTSPEED.
 [g502hub.ahmedxsaad.me](https://g502hub.ahmedxsaad.me)
 
 DPI levels and sniper, lighting with live screen, audio and game effects,
-button remapping with G-Shift, five onboard profiles, and rules that change
+button remapping with G-Shift, onboard profiles, macros, and rules that change
 everything when you start a game or a YouTube video. No Windows, no Wine,
 no root.
 
 ![G502 Hub: live lighting following the screen](docs/screenshots/lighting-live.webp)
+
+## Supported mice
+
+| G502 HERO | G502 Proteus Spectrum | G502 X LIGHTSPEED |
+|:---:|:---:|:---:|
+| [![G502 Hub with a G502 HERO](docs/screenshots/models/g502-hero.webp)](docs/screenshots/models/g502-hero.webp) | [![G502 Hub with a G502 Proteus Spectrum](docs/screenshots/models/g502-proteus-spectrum.webp)](docs/screenshots/models/g502-proteus-spectrum.webp) | [![G502 Hub with a G502 X LIGHTSPEED](docs/screenshots/models/g502-x-lightspeed.webp)](docs/screenshots/models/g502-x-lightspeed.webp) |
+| Wired (`046d:c08b`). 5 profiles, DPI lights and logo. | Wired (`046d:c332`). 3 profiles, DPI lights and logo. It has the HERO's shape, so the app shows the HERO's photo. | On its cable (`046d:c098`), its LIGHTSPEED receiver or a POWERPLAY mousepad. 5 profiles and the battery level; it has no lights. |
+
+Want another Logitech mouse supported? [Here's how to help](docs/get-your-mouse-supported.md):
+two read-only commands, an issue, and trying a test version.
 
 ## Install
 
@@ -29,8 +40,8 @@ git clone https://github.com/Ahmedxsaad/g502-hub && cd g502-hub/packaging/aur
 makepkg -si
 ```
 
-It will be on the AUR (`yay -S g502-hub`) as soon as AUR account
-registration reopens.
+It's also on the AUR as [`g502-hub`](https://aur.archlinux.org/packages/g502-hub)
+(`yay -S g502-hub`), built from that same PKGBUILD for each release.
 
 Built and tested on EndeavourOS with KDE Plasma 6 (Wayland). Fedora and
 Debian/Ubuntu package names in the installer are best effort; reports welcome.
@@ -67,7 +78,8 @@ this one, so it needs G502 Hub running).
 waits, clicks, scrolling, media keys), with how long each key or click is
 held. Saved on the mouse they play on any
 computer; run by the app they can also type text in your layout, repeat while
-you hold the button, or toggle on and off.
+you hold the button, toggle on and off, or play different steps on press,
+while held and on release.
 
 **Profiles**: the 5 onboard slots: rename, activate, include in the G9 cycle,
 reset to factory, copy, **export to a file and import** (share your setup),
@@ -95,9 +107,9 @@ playing contains something (browsers, mpv, VLC, Spotify, anime apps…).
   Experimental; turn it on per game in Settings.
 
 **Internationalization (i18n)**
-- Native multi-language support (English and Simplified Chinese / 简体中文).
-- Automatically matches your system locale with a toggle in Settings.
-- Status bar messages and dynamic rule descriptions remain in English for this initial version.
+- In 13 languages: English, Deutsch, Español, Français, Italiano, Polski, Português (Brasil), Türkçe, Русский, العربية, 日本語, 한국어 and 简体中文. It follows your system language, or pick one in Settings.
+  Fixes from native speakers are welcome (`g502hub/gui/translations/*.ts`, opened with Qt Linguist).
+- A rule's one-line summary on the Games & apps page is still in English.
 
 ## Screenshots
 
@@ -127,9 +139,13 @@ protocol G HUB uses.
 
 ## FAQ
 
-**Does it support other G502 models?** Only the wired G502 HERO (USB
-`046d:c08b`) so far. Other models need someone with one to help test; open
-an issue with your "Copy for a bug report" info from the About page.
+**Which G502 models?** The wired G502 HERO (USB `046d:c08b`), the G502
+Proteus Spectrum (`046d:c332`) and the G502 X LIGHTSPEED, on its cable
+(`046d:c098`), through its receiver or through a POWERPLAY mousepad. For
+another model, follow [docs/get-your-mouse-supported.md](docs/get-your-mouse-supported.md):
+two read-only commands, then an ["Another mouse" issue](https://github.com/Ahmedxsaad/g502-hub/issues/new?template=another_mouse.yml).
+Adding a model needs someone with it to help test; how the code side works is in
+[docs/adding-a-mouse.md](docs/adding-a-mouse.md).
 
 **Wayland?** Yes, that's what it's built on. Screen capture goes through the
 desktop's screen-sharing portal (KDE asks once which screen to share), the
@@ -174,6 +190,7 @@ sudo udevadm trigger --action=change --sysname-match=uinput
 python3 -m g502hub.gui                     # the app
 QT_QPA_PLATFORM=offscreen python3 -m pytest
 tools/update-translations.sh               # extract & compile GUI translations (.ts / .qm)
+tools/new_mouse.py report.md               # triage a new mouse from its owner's probe report
 sh bridge/logitechled/build.sh             # LogitechLed.dll (needs clang, llvm, lld)
 QT_QPA_PLATFORM=offscreen tools/screenshots.py   # README / website screenshots
 tools/deploy-site.sh                       # publish the website (Cloudflare)
@@ -182,7 +199,7 @@ tools/deploy-site.sh                       # publish the website (Cloudflare)
 ```
 g502hub/hidpp.py       HID++ 2.0 transport over hidraw
 g502hub/device.py      G502 features: 0x8100 onboard, 0x2201 DPI, 0x8060 rate, 0x8070 LEDs, 0x8110 spy
-g502hub/onboard.py     profile/directory/binding/LED codecs (format 2)
+g502hub/onboard.py     profile/directory/binding/LED codecs (formats 2 and 3)
 g502hub/macro.py       onboard macro codec (format 1)
 g502hub/backup.py      dump/restore
 g502hub/sharing.py     profile files (.g502profile)
@@ -196,6 +213,9 @@ g502hub/gui/translations/  GUI translation files (.ts source and .qm binary)
 bridge/logitechled/    the LogitechLed.dll stand-in (freestanding C)
 docs/protocol.md       wire protocol reference with sources
 docs/hardware-notes.md behaviour verified on the real mouse
+docs/get-your-mouse-supported.md  what a mouse owner does to get it added
+docs/adding-a-mouse.md how a new model gets supported
+CLAUDE.md              rules and a code map for working on the repository
 ```
 
 ## Credits

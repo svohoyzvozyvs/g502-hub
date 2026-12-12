@@ -1,7 +1,7 @@
-"""An interactive top view of the G502 HERO.
+"""An interactive top view of the mouse.
 
-Buttons are hit-testable regions keyed by onboard slot (0-10); the two LED
-zones are "zone0" (DPI lights) and "zone1" (logo) and show live effects.
+Buttons are hit-testable regions keyed by onboard slot (0-10); the HERO's two
+LED zones are "zone0" (DPI lights) and "zone1" (logo) and show live effects.
 The mouse is Logitech's product photo (see photo.py), downloaded on first start.
 """
 
@@ -9,14 +9,14 @@ import time
 from math import cos, hypot, pi
 
 from PySide6.QtCore import QPointF, QRectF, Qt, QTimer, Signal
-from PySide6.QtGui import QColor, QFont, QPainter, QPen, QRadialGradient, QTransform
+from PySide6.QtGui import QColor, QFont, QPainter, QPen, QPixmap, QRadialGradient, QTransform
 from PySide6.QtWidgets import QToolTip, QWidget
 
 from . import theme
-from .photo import PhotoFetcher, PhotoSkin, load_image
+from ..buttons import HERO_BUTTONS
+from .photo import HERO_PHOTO, PHOTOS, PhotoFetcher, PhotoSkin, load_image
 
-BADGES = {0: "G1", 1: "G2", 2: "G3", 3: "G4", 4: "G5", 5: "G6", 6: "G7", 7: "G8",
-          8: "G9", 9: "›", 10: "‹"}
+BADGES = {slot: b.badge for slot, b in enumerate(HERO_BUTTONS)}  # by the HERO's slot
 
 
 def effect_color(effect, t):
@@ -44,12 +44,11 @@ class MouseView(QWidget):
         super().__init__(parent)
         self.setMouseTracking(True)
         self.setMinimumSize(300, 400)
+        self.model = "G502 HERO"
         self.skin = PhotoSkin(load_image())
         self.elements = self.skin.elements
         self.fetcher = PhotoFetcher(self)
-        self.fetcher.done.connect(self._fetched)
-        if not self.skin.ready:
-            self.fetch_photo()
+        self.fetcher.done.connect(self._fetched)  # set_layout fetches the photo once the mouse is known
         self.mode = "plain"  # "assign", "light" or "plain"
         self.selected = set()
         self.hovered = None
@@ -59,13 +58,30 @@ class MouseView(QWidget):
         self.live = {}  # zone -> QColor streamed by a live effect, overriding self.leds
         self._t0 = time.monotonic()
         self._timer = QTimer(self, interval=33)
-        self._timer.timeout.connect(self.update)
+        self._timer.timeout.connect(self._update_lights)
+        self._backdrop = self._backdrop_key = None  # halo + photo at the current size
+        self._fonts = {}
 
     # ------------------------------------------------------------ API
 
     def set_mode(self, mode):
         self.mode = mode
         self.hovered = None
+        self.update()
+
+    def set_layout(self, positions, leds, photo="hero", model="G502 HERO"):
+        """The mouse's picture, which spot each button slot has (device.Model.positions), and
+        whether it has lights."""
+        self.model = model
+        photo = PHOTOS.get(photo, HERO_PHOTO)
+        if photo is not self.skin.photo:
+            self.skin = PhotoSkin(load_image(photo), photo)
+            self.photoChanged.emit()
+        if not self.skin.ready and not self.fetcher.busy:
+            self.fetch_photo()
+        self.skin.set_layout(positions, leds)
+        self.elements = self.skin.elements
+        self.badges = {slot: BADGES[pos] for slot, pos in enumerate(positions) if pos in BADGES}
         self.update()
 
     def set_selected(self, keys):
@@ -89,12 +105,13 @@ class MouseView(QWidget):
 
     def fetch_photo(self):
         """Download Logitech's photo (first start, or to replace a damaged copy)."""
-        self.skin.message = self.tr("Getting the picture of your G502 HERO from logitechg.com…")
+        self.skin.message = self.tr("Getting the picture of your {model} from logitechg.com…").format(
+            model=self.model)
         self.update()
-        self.fetcher.start()
+        self.fetcher.start(self.skin.photo)
 
     def _fetched(self, error):
-        image = None if error else load_image()
+        image = None if error else load_image(self.skin.photo)
         if image is None:
             err_msg = error or self.tr("damaged file")
             self.skin.message = (self.tr("Couldn't download the picture of the mouse ({error}). ").format(error=err_msg) +
@@ -108,7 +125,13 @@ class MouseView(QWidget):
         """colors: {zone: QColor} from a live effect; {} to show the saved effects again."""
         self.live = dict(colors)
         self._sync_animation()
-        self.update()
+        self._update_lights()
+
+    def _update_lights(self):
+        """Repaint just the lit zones: an animation or a live effect changes nothing else."""
+        transform = self._transform()
+        for bounds in self.skin.light_bounds():
+            self.update(transform.mapRect(bounds).toAlignedRect().adjusted(-2, -2, 2, 2))
 
     # ------------------------------------------------------------ geometry
 
@@ -169,30 +192,65 @@ class MouseView(QWidget):
 
     # ------------------------------------------------------------ painting
 
-    def paintEvent(self, _):
+    def _backdrop_pixmap(self):
+        """The halo and the photo, drawn once per size: scaling the photo every frame of an
+        LED animation was most of the app's idle CPU."""
+        dpr = self.devicePixelRatioF()
+        skin = self.skin
+        key = (self.width(), self.height(), dpr, skin, skin.base.cacheKey() if skin.ready else skin.message)
+        if key != self._backdrop_key:
+            pix = QPixmap(max(1, round(self.width() * dpr)), max(1, round(self.height() * dpr)))
+            pix.setDevicePixelRatio(dpr)
+            pix.fill(Qt.GlobalColor.transparent)
+            p = QPainter(pix)
+            p.setRenderHint(QPainter.RenderHint.Antialiasing)
+            p.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
+            p.setTransform(self._transform())
+            center, radius = skin.halo
+            halo = QRadialGradient(center, radius)
+            halo.setColorAt(0, QColor(24, 46, 64, 130))
+            halo.setColorAt(0.6, QColor(14, 22, 30, 60))
+            halo.setColorAt(1, QColor(0, 0, 0, 0))
+            p.fillRect(skin.canvas, halo)
+            skin.paint_base(p)
+            p.end()
+            self._backdrop, self._backdrop_key = pix, key
+        return self._backdrop
+
+    def paintEvent(self, event):
         p = QPainter(self)
+        p.drawPixmap(0, 0, self._backdrop_pixmap())
         p.setRenderHint(QPainter.RenderHint.Antialiasing)
         p.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
-        p.setTransform(self._transform())
+        transform = self._transform()
+        p.setTransform(transform)
         t = time.monotonic() - self._t0
         colors = {z: self.live[z] if z in self.live else effect_color(e, t) for z, e in self.leds.items()}
 
-        center, radius = self.skin.halo
-        halo = QRadialGradient(center, radius)
-        halo.setColorAt(0, QColor(24, 46, 64, 130))
-        halo.setColorAt(0.6, QColor(14, 22, 30, 60))
-        halo.setColorAt(1, QColor(0, 0, 0, 0))
-        p.fillRect(self.skin.canvas, halo)
+        self.skin.paint_overlays(p, colors, self)
 
-        self.skin.paint(p, colors, self)
-
+        dirty = event.region()
         if self.mode == "assign":
+            r = self.skin.badge_radius + 2
             for el in self.elements:
-                if el.kind == "button":
+                if el.kind != "button":
+                    continue
+                area = QRectF(el.badge_at.x() - r, el.badge_at.y() - r, 2 * r, 2 * r)
+                if el.anchor is not None:
+                    area = area.united(QRectF(el.anchor, el.anchor).adjusted(-r, -r, r, r))
+                if dirty.intersects(transform.mapRect(area).toAlignedRect()):  # skip text outside the repaint
                     self._paint_badge(p, el)
         if self.mode == "light":
             for text, anchor, end, key in self.skin.callouts:
                 self._paint_callout(p, text, anchor, end, key)
+
+    def _font(self, size, weight):
+        f = self._fonts.get((size, weight))
+        if f is None:
+            f = self._fonts[size, weight] = QFont(theme.FONT_FAMILY)
+            f.setPixelSize(size)
+            f.setWeight(weight)
+        return f
 
     def _state_colors(self, el):
         if el.key in self.selected and self._interactive(el):
@@ -213,10 +271,7 @@ class MouseView(QWidget):
         p.setPen(QPen(QColor(theme.ACCENT if selected else "#6b7380"), 1.2 * s.pen_scale * 0.6))
         p.setBrush(QColor(theme.ACCENT) if selected else QColor("#2d3a47") if hovered else QColor(20, 23, 27, 225))
         p.drawEllipse(el.badge_at, s.badge_radius, s.badge_radius)
-        f = QFont(theme.FONT_FAMILY)
-        f.setPixelSize(s.badge_font[0] if len(self.badges[el.key]) > 1 else s.badge_font[1])
-        f.setWeight(QFont.Weight.Bold)
-        p.setFont(f)
+        p.setFont(self._font(s.badge_font[0] if len(self.badges[el.key]) > 1 else s.badge_font[1], QFont.Weight.Bold))
         p.setPen(QColor("#001018" if selected else theme.TEXT))
         r = s.badge_radius + 1
         p.drawText(QRectF(el.badge_at.x() - r, el.badge_at.y() - r, 2 * r, 2 * r),

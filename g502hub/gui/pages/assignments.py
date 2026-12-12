@@ -1,14 +1,14 @@
 """ASSIGNMENTS page: what each button does, on the primary and G-Shift layers."""
 
 from PySide6.QtCore import QT_TRANSLATE_NOOP
-from PySide6.QtWidgets import (QCheckBox, QHBoxLayout, QLabel, QMessageBox, QPushButton, QStackedWidget,
+from PySide6.QtWidgets import (QHBoxLayout, QLabel, QMessageBox, QPushButton, QStackedWidget,
                                QVBoxLayout, QWidget)
 
 from ... import keys
 from ...onboard import SPECIAL_CODES, Consumer, Disabled, Key, MouseButton, Special, Unassigned
 from .. import labels
 from ..macro_engine import toggleable
-from ..widgets import Card, ChoiceList, KeyCapture, Segmented, heading, muted
+from ..widgets import Card, CheckBox, ChoiceList, KeyCapture, Segmented, heading, muted
 from . import Page
 
 LEFT_CLICK = MouseButton(0x0001)
@@ -87,7 +87,7 @@ class AssignmentsPage(Page):
         row.addWidget(self.disable_btn)
         row.addStretch()
         current.body.addLayout(row)
-        self.toggle = QCheckBox(self.tr("Toggle: press once to hold it down, again to let go"))
+        self.toggle = CheckBox(self.tr("Toggle: press once to hold it down, again to let go"))
         self.toggle.toggled.connect(self._toggle_changed)
         current.body.addWidget(self.toggle)
         self.toggle_hint = muted("", "Faint")
@@ -264,7 +264,7 @@ class AssignmentsPage(Page):
     def _assign_macro(self, macro_id):
         def done(error):
             if error:
-                err_text = self.tr("Couldn't put the macro on {button}: {error}").format(button=labels.button_name(self.slot), error=error)
+                err_text = self.tr("Couldn't put the macro on {button}: {error}").format(button=labels.button_name(self.slot, self.state.positions), error=error)
                 self.state.status.emit("error", err_text)
             self.refresh()
         self.engine.assign(self.state.active_slot, self.layer, self.slot, macro_id, done)
@@ -294,13 +294,13 @@ class AssignmentsPage(Page):
         if profile is None:
             return
         bindings = self._bindings(profile)
-        self.view.tooltips = {i: f"{labels.button_name(i)}\n{self._describe(i, bindings[i])}"
-                              for i in range(len(labels.BUTTON_NAMES))}
+        self.view.tooltips = {i: f"{labels.button_name(i, self.state.positions)}\n{self._describe(i, bindings[i])}"
+                              for i in range(len(self.state.positions))}
         self.view.set_selected([self.slot])
         current = bindings[self.slot]
         held = self.engine.toggle_on(self.state.active_slot, self.layer, self.slot)
         macro = None if held else self.engine.macro_on(self.state.active_slot, self.layer, self.slot, current)
-        self.button_name.setText(labels.button_name(self.slot))
+        self.button_name.setText(labels.button_name(self.slot, self.state.positions))
         prefix = self.tr("G-Shift layer: ") if self.layer else ""
         self.current.setText(prefix + self._describe(self.slot, current))
         self._show_macros(macro)

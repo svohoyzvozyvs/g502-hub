@@ -4,17 +4,18 @@ import os
 
 from PySide6.QtCore import QUrl
 from PySide6.QtGui import QDesktopServices
-from PySide6.QtWidgets import QCheckBox, QComboBox, QHBoxLayout, QLabel, QMessageBox, QPushButton, QVBoxLayout, QWidget
+from PySide6.QtWidgets import QComboBox, QHBoxLayout, QLabel, QMessageBox, QPushButton, QVBoxLayout, QWidget
 
 from ... import about, settings
 from .. import photo, system
-from ..i18n import AVAILABLE_LANGUAGES, effective_language, get_current_language
+from ..i18n import AVAILABLE_LANGUAGES, detect_system_language, effective_language, get_current_language
 from ..updates import Updates
-from ..widgets import heading, muted
+from ..widgets import CheckBox, heading, muted
 from . import Page
 
 
 class SettingsPage(Page):
+    needs_mouse = False
     icon = "settings"
     mouse_mode = "plain"
 
@@ -28,11 +29,22 @@ class SettingsPage(Page):
         title = QLabel(self.tr("Settings"))
         title.setObjectName("Title")
         self.layout.addWidget(title)
+        self.show_tour = None  # set by the window
+        tour_row = QHBoxLayout()
+        self.tour_btn = QPushButton(self.tr("Show the tour"))
+        self.tour_btn.setToolTip(self.tr("A quick walk through what each page does"))
+        self.tour_btn.clicked.connect(lambda: self.show_tour and self.show_tour())
+        tour_row.addWidget(self.tour_btn)
+        tour_row.addStretch()
+        self.layout.addLayout(tour_row)
 
         # Language selection
         self.layout.addWidget(heading(self.tr("Language")))
         self.lang_box = QComboBox()
         for code, label in AVAILABLE_LANGUAGES.items():
+            if code == "auto":  # say which language that is, so it doesn't look like a language of its own
+                label = self.tr("System default ({language})").format(
+                    language=AVAILABLE_LANGUAGES.get(detect_system_language(), "English"))
             self.lang_box.addItem(label, code)
         self.restart_app = None  # set by the window: quit and start again
         self.start_lang = get_current_language()  # the one this run is showing
@@ -46,11 +58,11 @@ class SettingsPage(Page):
         self.layout.addWidget(self.lang_hint)
 
         self.layout.addWidget(heading(self.tr("Startup")))
-        self.autostart = QCheckBox(self.tr("Start G502 Hub when I log in (in the tray)"))
+        self.autostart = CheckBox(self.tr("Start G502 Hub when I log in (in the tray)"))
         self.autostart.setChecked(system.autostart_enabled())
         self.autostart.toggled.connect(system.set_autostart)
         self.layout.addWidget(self.autostart)
-        self.close_to_tray = QCheckBox(self.tr("Keep running in the tray when I close the window"))
+        self.close_to_tray = CheckBox(self.tr("Keep running in the tray when I close the window"))
         self.close_to_tray.setChecked(settings.load().get("close_to_tray", True))
         self.close_to_tray.toggled.connect(lambda on: settings.update(close_to_tray=on))
         self.layout.addWidget(self.close_to_tray)
@@ -70,7 +82,7 @@ class SettingsPage(Page):
         row.addWidget(self.notes_btn)
         row.addStretch()
         self.layout.addLayout(row)
-        self.update_check = QCheckBox(self.tr("Check for updates once a day"))
+        self.update_check = CheckBox(self.tr("Check for updates once a day"))
         self.update_check.setChecked(settings.load().get("update_check", True))
         self.update_check.toggled.connect(self._toggle_update_check)
         self.layout.addWidget(self.update_check)
@@ -80,7 +92,7 @@ class SettingsPage(Page):
         self._show_updates()
 
         self.layout.addWidget(heading(self.tr("On-screen popup")))
-        self.osd = QCheckBox(self.tr("Show DPI and profile changes on screen"))
+        self.osd = CheckBox(self.tr("Show DPI and profile changes on screen"))
         self.osd.setChecked(settings.load().get("osd", True))
         self.osd.toggled.connect(lambda on: settings.update(osd=on))
         self.layout.addWidget(self.osd)
@@ -105,30 +117,36 @@ class SettingsPage(Page):
         self._fix = system.PermissionFix()
         self._fix.finished.connect(self._fixed)
 
-        self.layout.addWidget(heading(self.tr("Game integrations")))
-        self.layout.addWidget(muted(self.tr("Used by rules with “Game-driven” lighting (Games & apps)."), "Faint"))
+        # Lighting integrations: hidden for a mouse without lights
+        self.light_settings = QWidget()
+        lcol = QVBoxLayout(self.light_settings)
+        lcol.setContentsMargins(0, 0, 0, 0)
+        lcol.setSpacing(self.layout.spacing())
+        lcol.addWidget(heading(self.tr("Game integrations")))
+        lcol.addWidget(muted(self.tr("Used by rules with “Game-driven” lighting (Games & apps)."), "Faint"))
         self.gsi_status = muted("")
-        self.layout.addWidget(self.gsi_status)
+        lcol.addWidget(self.gsi_status)
         row = QHBoxLayout()
         self.gsi_btn = QPushButton()
         self.gsi_btn.clicked.connect(self._toggle_gsi)
         row.addWidget(self.gsi_btn)
         row.addStretch()
-        self.layout.addLayout(row)
+        lcol.addLayout(row)
         self.gsi_note = muted(self.tr("Restart the game after setting this up. Dota 2 also needs "
                                       "-gamestateintegration in its Steam launch options."), "Faint")
-        self.layout.addWidget(self.gsi_note)
+        lcol.addWidget(self.gsi_note)
 
-        self.layout.addWidget(heading(self.tr("LIGHTSYNC bridge for Proton games")))
-        self.layout.addWidget(muted(self.tr("Windows games with Logitech lighting (like Uncharted, The Last of "
-                                            "Us or GTA V) can drive the mouse through Proton, like with G HUB on "
-                                            "Windows. Turn it on per game; it adds a small LogitechLed.dll to that "
-                                            "game's Proton prefix, nothing in the game itself."), "Faint"))
+        lcol.addWidget(heading(self.tr("LIGHTSYNC bridge for Proton games")))
+        lcol.addWidget(muted(self.tr("Windows games with Logitech lighting (like Uncharted, The Last of "
+                                     "Us or GTA V) can drive the mouse through Proton, like with G HUB on "
+                                     "Windows. Turn it on per game; it adds a small LogitechLed.dll to that "
+                                     "game's Proton prefix, nothing in the game itself."), "Faint"))
         self.bridge = QWidget()
         self.bridge_col = QVBoxLayout(self.bridge)
         self.bridge_col.setContentsMargins(0, 0, 0, 0)
         self.bridge_col.setSpacing(6)
-        self.layout.addWidget(self.bridge)
+        lcol.addWidget(self.bridge)
+        self.layout.addWidget(self.light_settings)
         self.layout.addStretch()
 
     def _lang_changed(self, idx):
@@ -199,10 +217,13 @@ class SettingsPage(Page):
             self.restart_app()
 
     def refresh(self):
+        self.tour_btn.setEnabled(self.state.connected)  # the tour shows the mouse's own settings
         ready = self.view.skin.ready
-        photo_desc = self.tr("Logitech's product photo of the G502 HERO. It's their image, so G502 Hub doesn't include it: "
-                             "it was downloaded from logitechg.com the first time the app started, and is kept in {path}.")
-        self.picture.setText(photo_desc.format(path=photo.PHOTO_PATH.parent) if ready else self.view.skin.message)
+        photo_desc = self.tr("Logitech's product photo of the {model}. It's their image, so G502 Hub doesn't include "
+                             "it: it was downloaded from logitechg.com the first time the app saw this mouse, and is "
+                             "kept in {path}.")
+        self.picture.setText(photo_desc.format(model=self.view.model, path=photo.DATA_DIR)
+                             if ready else self.view.skin.message)
         self.picture_btn.setText(self.tr("Downloading…") if self.view.fetcher.busy else self.tr("Download it again"))
         self.picture_btn.setEnabled(not self.view.fetcher.busy)
         rule = system.udev_rule_status()
@@ -217,6 +238,7 @@ class SettingsPage(Page):
         self.fix_btn.setText(self.tr("Update the rule (asks for your password)") if rule == "old" else
                              self.tr("Allow access (asks for your password)"))
         self.fix_btn.setVisible(rule != "current")
+        self.light_settings.setVisible(bool(self.state.zones) or not self.state.connected)
         self._show_games()
         self._show_bridge()
 
@@ -275,7 +297,7 @@ class SettingsPage(Page):
             self.bridge_col.addWidget(muted(self.tr("The bridge DLL isn't built in this copy yet: install lld "
                                                     "(sudo pacman -S lld) and run bridge/logitechled/build.sh."),
                                             "Faint"))
-        for appid, name, pfx in prefixes:
+        for _appid, name, pfx in prefixes:
             row = QHBoxLayout()
             row.addWidget(QLabel(name), 1)
             on = bridge.is_installed(pfx)

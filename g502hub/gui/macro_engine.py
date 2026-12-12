@@ -274,7 +274,8 @@ class MacroEngine(QObject):
 
         def job(dev):
             dev.spy_start()
-            return dev.path, dev.hidpp.feature_index(SPY_FEATURE)
+            # Behind a receiver, the spy's events carry the mouse's device index
+            return dev.path, dev.hidpp.feature_index(SPY_FEATURE), dev.hidpp.index
 
         def started(result, error):
             self._starting = False
@@ -343,7 +344,7 @@ class MacroEngine(QObject):
                 macro = self.get(mid) if mid else None
                 if macro is not None:
                     try:
-                        events = macros.expand(macro, self.keylabels.typing)
+                        events = macros.play_events(macro, self.keylabels.typing)
                     except macros.MacroError as e:
                         self.state.status.emit("error", f"“{macro.name}”: {e}")
                         continue

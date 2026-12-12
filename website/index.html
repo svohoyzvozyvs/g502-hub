@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>G502 Hub</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="G502 Hub is an unofficial G HUB alternative for the Logitech G502 HERO on Linux: DPI levels, onboard profiles, button remapping, macros, and lighting that follows your screen, music and games.">
+<meta name="description" content="G502 Hub is an unofficial G HUB alternative for Logitech G502 mice on Linux (HERO, Proteus Spectrum, X LIGHTSPEED): DPI levels, onboard profiles, button remapping, macros, and lighting that follows your screen, music and games.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://g502hub.ahmedxsaad.me/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://g502hub.ahmedxsaad.me/">
-<meta property="og:title" content="G502 Hub: an unofficial G HUB alternative for the G502 HERO on Linux">
+<meta property="og:title" content="G502 Hub: an unofficial G HUB alternative for G502 mice on Linux">
 <meta property="og:description" content="DPI levels and sniper, onboard profiles, G-Shift, macros, and lighting that follows your screen, your music and your games. Free and open source.">
 <meta property="og:image" content="https://g502hub.ahmedxsaad.me/screenshots/profiles.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -151,6 +151,20 @@ nav.top ul a:hover { color: var(--ink); }
 .ruler .lvl text { fill: var(--ink); text-anchor: middle; font-weight: 600; }
 @media (max-width: 720px) { .ruler .wrap { grid-template-columns: minmax(0, 1fr); } }
 
+/* ------------------------------------------------------------ mice */
+.mice { padding-block: 96px 10px; }
+.mice .head { display: grid; gap: 16px; margin-bottom: 36px; }
+.models { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.models figure { margin: 0; border: 1px solid var(--seam); border-radius: 14px; background: var(--carbon); overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.models .shot { height: 340px; display: flex; justify-content: center; padding: 24px; background: radial-gradient(60% 55% at 50% 50%, #14202b, var(--void)); }
+.models .shot img { height: 100%; width: auto; }
+.models figcaption { padding: 16px 18px 20px; display: grid; gap: 8px; align-content: start; border-top: 1px solid var(--seam); }
+.models h3 { font-size: 26px; }
+.models .spec { font: 500 13px/1.6 var(--mono); color: var(--dust); }
+.models .spec b { color: var(--ink); font-weight: 600; }
+.models .note { font-size: 14px; color: var(--dust); }
+@media (max-width: 820px) { .models { grid-template-columns: minmax(0, 1fr); } .models .shot { height: 280px; } }
+
 /* ------------------------------------------------------------ chapters */
 section.chapter { padding-block: 96px 30px; }
 .chapter .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 54px; align-items: center; }
@@ -269,6 +283,7 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
   <div class="wrap">
     <a class="mark" href="#top"><i></i>G502 HUB</a>
     <ul>
+      <li class="opt"><a href="#mice">Mice</a></li>
       <li class="opt"><a href="#lighting">Features</a></li>
       <li class="opt"><a href="#rules">Rules</a></li>
       <li><a href="#install">Install</a></li>
@@ -281,7 +296,7 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="eyebrow">Unofficial · for the Logitech G502 HERO · Linux</div>
+      <div class="eyebrow">Unofficial · for Logitech G502 mice · Linux</div>
       <h1>All of your <span class="lit">G502</span> <em>on Linux</em></h1>
       <p class="lede">An unofficial G HUB alternative: DPI levels and sniper, five onboard profiles, button remapping with G-Shift, macros, and lighting that follows your screen, your music and your games. Free, open source, and no Windows anywhere.</p>
       <div class="install-chip">
@@ -346,6 +361,41 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
   </div>
 </section>
 
+<section class="mice" id="mice">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Works with</div>
+      <h2>Three G502s</h2>
+      <p class="muted">Each with its own buttons, profile slots and picture in the app. The photos are Logitech's, loaded from logitechg.com.</p>
+    </div>
+    <div class="models">
+      <figure>
+        <div class="shot"><img src="https://resource.logitechg.com/c_crop,x_730,y_130,w_1030,h_1850/c_scale,w_320/f_auto/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png" srcset="https://resource.logitechg.com/c_crop,x_730,y_130,w_1030,h_1850/c_scale,w_320/f_auto/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png 1x, https://resource.logitechg.com/c_crop,x_730,y_130,w_1030,h_1850/c_scale,w_640/f_auto/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png 2x" width="320" height="575" alt="The Logitech G502 HERO from above" loading="lazy" decoding="async"></div>
+        <figcaption>
+          <h3>G502 HERO</h3>
+          <p class="spec"><b>Wired</b> · 046d:c08b<br>5 profiles · DPI lights and logo</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="shot"><img src="https://resource.logitechg.com/c_crop,x_730,y_130,w_1030,h_1850/c_scale,w_320/f_auto/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png" srcset="https://resource.logitechg.com/c_crop,x_730,y_130,w_1030,h_1850/c_scale,w_320/f_auto/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png 1x, https://resource.logitechg.com/c_crop,x_730,y_130,w_1030,h_1850/c_scale,w_640/f_auto/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png 2x" width="320" height="575" alt="The Logitech G502 HERO, which has the same shape as the Proteus Spectrum" loading="lazy" decoding="async"></div>
+        <figcaption>
+          <h3>G502 Proteus Spectrum</h3>
+          <p class="spec"><b>Wired</b> · 046d:c332<br>3 profiles · DPI lights and logo</p>
+          <p class="note">Pictured: the HERO, which has the same shape. The app shows it for the Proteus too.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="shot"><img src="https://resource.logitechg.com/c_crop,x_725,y_140,w_1055,h_1850/c_scale,w_320/f_auto/content/dam/gaming/en/products/g502x-lightspeed/gallery/g502-x-lightspeed-mouse-top-angle-black-gallery-1.png" srcset="https://resource.logitechg.com/c_crop,x_725,y_140,w_1055,h_1850/c_scale,w_320/f_auto/content/dam/gaming/en/products/g502x-lightspeed/gallery/g502-x-lightspeed-mouse-top-angle-black-gallery-1.png 1x, https://resource.logitechg.com/c_crop,x_725,y_140,w_1055,h_1850/c_scale,w_640/f_auto/content/dam/gaming/en/products/g502x-lightspeed/gallery/g502-x-lightspeed-mouse-top-angle-black-gallery-1.png 2x" width="320" height="561" alt="The Logitech G502 X LIGHTSPEED from above" loading="lazy" decoding="async"></div>
+        <figcaption>
+          <h3>G502 X LIGHTSPEED</h3>
+          <p class="spec"><b>Cable, LIGHTSPEED receiver or POWERPLAY</b> · 046d:c098<br>5 profiles · battery level · no lights</p>
+        </figcaption>
+      </figure>
+    </div>
+    <p class="muted" style="margin-top: 22px">Want another Logitech mouse supported? <a href="https://github.com/Ahmedxsaad/g502-hub/blob/main/docs/get-your-mouse-supported.md">Here's how to help</a>: two read-only commands and an issue. That's how the X got added.</p>
+  </div>
+</section>
+
 <section class="chapter" id="lighting">
   <div class="wrap">
     <div class="copytext">
@@ -360,7 +410,7 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
       </ul>
     </div>
     <figure class="appwin" data-colors="#ff2d95,#00e5ff">
-      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2: PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
+      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
       <div class="appbody">
         <img src="screenshots/lighting-live-panel.webp" width="1004" height="1472" alt="The Lightsync page with the screen sampler selected" loading="eager">
         <canvas class="lit" width="778" height="736" aria-hidden="true"></canvas>
@@ -383,7 +433,7 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
       </ul>
     </div>
     <figure class="appwin" data-colors="#14b4ff,#14b4ff">
-      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2: PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
+      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
       <div class="appbody">
         <img src="screenshots/sensitivity-panel.webp" width="1004" height="1472" alt="The Sensitivity page with four DPI levels on a track and the report rate at 1000 Hz" loading="lazy">
         <canvas class="lit" width="778" height="736" aria-hidden="true"></canvas>
@@ -402,13 +452,13 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
       <ul>
         <li><b>Any key combination</b>, labelled for your keyboard layout: QWERTY, AZERTY, QWERTZ and the rest.</li>
         <li>Mouse buttons, scrolling, DPI and profile controls, and <b>media keys</b>.</li>
-        <li><b>Macros</b> recorded or built step by step, with how long each key is held: saved on the mouse, or run by the app to type text and repeat while held.</li>
+        <li><b>Macros</b> recorded or built step by step, with how long each key is held: saved on the mouse, or run by the app to type text, repeat while held, or do one thing on press and another on release.</li>
         <li><b>Toggle</b> a key or mouse button: press once to hold it down, again to let go. The app does this one, so it needs to be running.</li>
         <li>Everything else is stored in the mouse, so it works on any computer.</li>
       </ul>
     </div>
     <figure class="appwin" data-colors="#3ddc84,#3ddc84">
-      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2: PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
+      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
       <div class="appbody">
         <img src="screenshots/assignments-panel.webp" width="1004" height="1472" alt="The Assignments page with the G6 sniper button selected" loading="lazy">
         <canvas class="lit" width="778" height="736" aria-hidden="true"></canvas>
@@ -453,7 +503,7 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
         <div class="rule"><span class="k">WHEN</span><span>mpv is in front</span><span class="arrow">→</span><span class="then"><i class="dot" style="background:#7c4dff"></i>Screen sampler</span></div>
       </div>
       <figure class="appwin" data-colors="#ff1e1e,#ff1e1e">
-      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2: PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
+      <div class="appbar"><b>G502 HERO</b><span class="pill">PROFILE 2</span><span class="pill dpi">1600 DPI · LEVEL 3/4</span></div>
       <div class="appbody">
         <img src="screenshots/games-panel.webp" width="1004" height="1472" alt="The Games and apps page with a YouTube rule active" loading="lazy">
         <canvas class="lit" width="778" height="736" aria-hidden="true"></canvas>
@@ -516,7 +566,7 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
       <div class="tabpanel" role="tabpanel" id="panel-aur" aria-labelledby="tab-aur" hidden>
         <div class="term"><pre id="cmd-aur"><span class="p">$ </span>git clone https://github.com/Ahmedxsaad/g502-hub && cd g502-hub/packaging/aur
 <span class="p">$ </span>makepkg -si</pre><button class="copy" type="button" data-copy="cmd-aur">Copy</button></div>
-        <p class="muted">For Arch, EndeavourOS, Manjaro and CachyOS: builds a real pacman package, the Proton bridge included, so <code>pacman -R g502-hub</code> removes it cleanly. It will be on the AUR (<code>yay -S g502-hub</code>) as soon as AUR registration reopens.</p>
+        <p class="muted">For Arch, EndeavourOS, Manjaro and CachyOS: builds a real pacman package, the Proton bridge included, so <code>pacman -R g502-hub</code> removes it cleanly. It's also on the AUR: <code>yay -S g502-hub</code>.</p>
       </div>
       <div class="tabpanel" role="tabpanel" id="panel-src" aria-labelledby="tab-src" hidden>
         <div class="term"><pre id="cmd-src"><span class="p">$ </span>git clone https://github.com/Ahmedxsaad/g502-hub && cd g502-hub
@@ -527,7 +577,7 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
       </div>
     </div>
     <div class="reqs">
-      <div><b>Mouse</b>Logitech G502 HERO, wired (USB 046d:c08b).</div>
+      <div><b>Mouse</b>Logitech G502 HERO, wired (USB 046d:c08b), G502 Proteus Spectrum (046d:c332), or G502 X LIGHTSPEED on its cable (046d:c098), its receiver or a POWERPLAY mousepad.</div>
       <div><b>System</b>Built on EndeavourOS with KDE Plasma 6 on Wayland. Fedora and Ubuntu: best effort.</div>
       <div><b>Close Piper</b>ratbagd rewrites the mouse's G-Shift layer when it saves, so quit it first.</div>
     </div>
@@ -541,9 +591,9 @@ footer .fine { grid-column: 1 / -1; font-size: 13px; color: var(--dust); max-wid
     <details><summary>Does it need Windows, Wine or G HUB?</summary><p>No. G502 Hub is a native Linux app that talks to the mouse directly. Wine only comes in if you want Proton games to drive the lights.</p></details>
     <details><summary>Does anything leave my computer?</summary><p>No. Screen and sound are analysed on your machine and never sent anywhere. The app only goes online to download the product photo of the mouse once, and to ask GitHub once a day whether there's a new version, which you can turn off in Settings.</p></details>
     <details><summary>Will my settings work without the app?</summary><p>Yes. DPI, buttons, report rate and the saved lighting live in the mouse's own memory, on Linux, Windows or a console. Live effects and rules need the app running, which it does quietly in the tray.</p></details>
-    <details><summary>What about other G502 models?</summary><p>Only the wired G502 HERO for now. Owners of a G502 X LIGHTSPEED and a G502 Proteus Spectrum are helping test those. If you have another G502 and want to help, open an issue with the info from the About page's "Copy for a bug report" button.</p></details>
-    <details><summary>Is it in my language?</summary><p>G502 Hub is in English and Simplified Chinese (简体中文), and follows your system language. You can pick one in Settings. Translations for other languages are welcome on GitHub.</p></details>
-    <details><summary>Macros?</summary><p>Yes, two kinds. Saved on the mouse, a macro plays on any computer: keys, media keys, clicks, scrolling and waits. Run by G502 Hub, it can also type text in your keyboard layout, repeat while you hold the button, or toggle on and off. Record one by typing, or build it step by step.</p></details>
+    <details><summary>What about other G502 models?</summary><p>The wired G502 HERO, the G502 Proteus Spectrum and the G502 X LIGHTSPEED (cable, receiver or POWERPLAY). If you have another one and want to help, <a href="https://github.com/Ahmedxsaad/g502-hub/blob/main/docs/get-your-mouse-supported.md">here's how</a>: two read-only commands and an "Another mouse" issue.</p></details>
+    <details><summary>Is it in my language?</summary><p>G502 Hub is in English, Deutsch, Español, Français, Italiano, Polski, Português (Brasil), Türkçe, Русский, العربية, 日本語, 한국어 and 简体中文. It follows your system language, and you can pick another in Settings. Corrections from native speakers are welcome on GitHub.</p></details>
+    <details><summary>Macros?</summary><p>Yes, two kinds. Saved on the mouse, a macro plays on any computer: keys, media keys, clicks, scrolling and waits. Run by G502 Hub, it can also type text in your keyboard layout, repeat while you hold the button, toggle on and off, or play different steps on press, while held and on release. Record one by typing, or build it step by step.</p></details>
   </div>
 </section>
 

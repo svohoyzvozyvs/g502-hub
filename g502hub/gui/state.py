@@ -5,11 +5,13 @@ import time
 from PySide6.QtCore import QCoreApplication, QEventLoop, QObject, QThread, QTimer, Signal, Slot
 
 from .. import backup, onboard, settings
-from ..device import MODE_ONBOARD, ROM, DeviceNotFound, G502, NoPermission
+from ..device import HERO_POSITIONS, MODE_ONBOARD, ROM, DeviceAsleep, DeviceNotFound, G502, NoPermission
 
 SAVE_DELAY_MS = 700
 POLL_MS = 250
+WIRELESS_POLL_MS = 1000  # each poll is two requests over the radio
 RECONNECT_MS = 2000
+BATTERY_MS = 60_000
 
 
 class _Worker(QObject):
@@ -74,12 +76,13 @@ class Bridge(QObject):
 
 
 class MouseState(QObject):
-    """What the UI edits: the 5 onboard profiles, plus live device state."""
+    """What the UI edits: the onboard profiles (5 on most G502s), plus live device state."""
 
     connectedChanged = Signal(bool)
     loaded = Signal()
     profileEdited = Signal(int)  # slot
     activeChanged = Signal()
+    batteryChanged = Signal()
     status = Signal(str, str)  # kind (busy, ok, error, info), text
 
     def __init__(self):
@@ -88,6 +91,11 @@ class MouseState(QObject):
         self.connected = False
         self.no_permission = False
         self.name = ""
+        self.model, self.device_id = "G502 HERO", "046d:c08b"  # until a mouse is read
+        self.positions = HERO_POSITIONS  # where each button slot is (device.Model.positions)
+        self.photo = "hero"  # which picture of the mouse (gui/photo.py PHOTOS)
+        self.wireless = False
+        self.battery = None  # (percent, charging) on a mouse with a battery
         self.firmware = []
         self.info = None
         self.zones = []
@@ -95,6 +103,7 @@ class MouseState(QObject):
         self.intervals = [1, 2, 4, 8]
         self.directory = None
         self.profiles = []  # slot n is profiles[n - 1]
+        self.empty = set()  # slots whose sector holds no valid profile (erased, or a bad CRC)
         self.factory = []
         self.pages = {}  # sector -> bytes, for sectors that aren't profiles (onboard macros)
         self.active_slot = None
@@ -112,6 +121,8 @@ class MouseState(QObject):
         self._poll_timer.timeout.connect(self._poll)
         self._led_timer = QTimer(self, singleShot=True, interval=40)
         self._led_timer.timeout.connect(self._send_led_preview)
+        self._battery_timer = QTimer(self, interval=BATTERY_MS)
+        self._battery_timer.timeout.connect(self._read_battery)
 
     # ------------------------------------------------------------ loading
 
@@ -135,7 +146,10 @@ class MouseState(QObject):
             directory = dev.read_directory()
             rom = onboard.Directory.decode(dev.read_sector(ROM))
             return {
-                "name": dev.name(), "firmware": dev.firmware(), "info": dev.onboard_info(),
+                "name": dev.name(), "model": dev.model, "device_id": dev.device_id,
+                "positions": dev.info.positions, "photo": dev.info.photo, "wireless": dev.wireless,
+                "battery": dev.battery(),
+                "firmware": dev.firmware(), "info": dev.onboard_info(),
                 "zones": dev.led_zones(), "dpi_range": dev.dpi_range(),
                 "intervals": dev.report_intervals(), "directory": directory,
                 "profiles": [dev.read_profile(e.sector) for e in directory.entries],
@@ -148,7 +162,7 @@ class MouseState(QObject):
             }
 
         if not self.connected:
-            self.status.emit("busy", "Looking for the G502 HERO…")
+            self.status.emit("busy", self.tr("Looking for the mouse…"))
         self.bridge.call(job, self._loaded)
 
     def _loaded(self, data, error):
@@ -156,38 +170,59 @@ class MouseState(QObject):
         self.no_permission = isinstance(error, NoPermission)
         if self.no_permission:
             self._set_connected(False)
-            self.status.emit("error", "The mouse is plugged in, but this user isn't allowed to open it yet.")
+            self.status.emit("error", self.tr("The mouse is plugged in, but this user isn't allowed to open it yet."))
             return
         if error:
             self._set_connected(False)
             if not isinstance(error, (OSError, DeviceNotFound)):
-                self.status.emit("error", f"Could not read the mouse: {error}")
+                self.status.emit("error", self.tr("Could not read the mouse: {error}").format(error=error))
+            elif isinstance(error, DeviceAsleep):
+                self.status.emit("info", self._asleep_text(error.model))
             else:
-                self.status.emit("info", str(error) if isinstance(error, DeviceNotFound)
-                                 else "Mouse disconnected")
+                self.status.emit("info", self.tr("No supported G502 found (is it plugged in?)")
+                                 if isinstance(error, DeviceNotFound) else self.tr("Mouse disconnected"))
             return
-        for key in ("name", "firmware", "info", "zones", "dpi_range", "intervals",
-                    "directory", "profiles", "factory", "dpi_index", "pages"):
+        for key in ("name", "model", "device_id", "firmware", "info", "zones", "dpi_range", "intervals",
+                    "directory", "profiles", "factory", "dpi_index", "pages", "positions", "photo", "wireless", "battery"):
             setattr(self, key, data[key])
         self.active_slot = self.slot_of(data["active"])
+        self.empty = {n for n, p in enumerate(self.profiles, 1) if not onboard.crc_ok(p.raw)}
+        self.set_poll_ms(POLL_MS)
         self._dirty.clear()
         self._backed_up |= data["copied"]  # the copy was backed up first
         self._set_connected(True)
+        self.batteryChanged.emit()
         self.loaded.emit()
-        self.status.emit("ok", "Copied the factory profiles to the mouse's memory, so they can be edited"
-                         if data["copied"] else "Ready")
+        self.status.emit("ok", self.tr("Copied the factory profiles to the mouse's memory, so they can be edited")
+                         if data["copied"] else self.tr("Ready"))
+
+    def _asleep_text(self, model):
+        return self.tr("The {model} is asleep or out of range. Move it to wake it up.").format(model=model)
 
     def _set_connected(self, connected):
         if connected != self.connected:
             self.connected = connected
             self._poll_timer.setInterval(self.poll_ms if connected else RECONNECT_MS)
+            if connected and self.battery is not None:
+                self._battery_timer.start()
+            else:
+                self._battery_timer.stop()
             self.connectedChanged.emit(connected)
+
+    def _read_battery(self):
+        if self.connected and not self.bridge.pending:
+            self.bridge.call(lambda dev: dev.battery(), self._battery_read)
+
+    def _battery_read(self, battery, error):
+        if not error and battery != self.battery:
+            self.battery = battery
+            self.batteryChanged.emit()
 
     def set_poll_ms(self, ms):
         """How often to read the active profile and DPI level (faster for DPI-linked effects)."""
-        self.poll_ms = ms
+        self.poll_ms = max(ms, WIRELESS_POLL_MS) if self.wireless else ms
         if self.connected:
-            self._poll_timer.setInterval(ms)
+            self._poll_timer.setInterval(self.poll_ms)
 
     def slot_of(self, sector):
         for n, entry in enumerate(self.directory.entries, 1):
@@ -210,7 +245,8 @@ class MouseState(QObject):
     def _polled(self, result, error):
         if error:
             self._set_connected(False)
-            self.status.emit("info", "Mouse disconnected")
+            self.status.emit("info", self._asleep_text(self.model) if self.wireless
+                             else self.tr("Mouse disconnected"))
             return
         slot, dpi_index = self.slot_of(result[0]), result[1]
         if (slot, dpi_index) != (self.active_slot, self.dpi_index):
@@ -230,12 +266,13 @@ class MouseState(QObject):
         for edits that move levels around.
         """
         slot = slot or self.active_slot
+        self.fill_empty(slot)  # an edit to an empty slot starts from its factory profile
         mutate(self.profiles[slot - 1])
         if dpi_index is not None and slot == self.active_slot:
             self.dpi_index = self._dpi_target = dpi_index
         self._dirty[slot] = self._dirty.get(slot, False) or reload
         self.profileEdited.emit(slot)
-        self.status.emit("busy", "Unsaved changes…")
+        self.status.emit("busy", self.tr("Unsaved changes…"))
         self._save_timer.start()
 
     def flush(self):
@@ -263,15 +300,23 @@ class MouseState(QObject):
 
         def done(count, error):
             if error:
-                self.status.emit("error", f"Saving failed: {error}")
+                self.status.emit("error", self.tr("Saving failed: {error}").format(error=error))
                 return
             self._backed_up = True
-            self.status.emit("ok", "Saved to mouse")
+            self.status.emit("ok", self.tr("Saved to mouse"))
 
-        self.status.emit("busy", "Saving to mouse…")
+        self.status.emit("busy", self.tr("Saving to mouse…"))
         self.bridge.call(job, done)
 
+    def fill_empty(self, slot):
+        """Put the factory profile into an empty slot before it's used, so the mouse never runs garbage."""
+        if slot in self.empty and self.factory:
+            self.reset_slot(slot)
+
     def activate(self, slot):
+        if not 1 <= slot <= len(self.directory.entries):
+            return  # a rule made for a mouse with more slots
+        self.fill_empty(slot)
         self.flush()
         if not self.directory.entries[slot - 1].enabled:
             self.set_slot_enabled(slot, True)  # the mouse won't switch to a disabled slot
@@ -279,7 +324,7 @@ class MouseState(QObject):
 
         def done(_, error):
             if error:
-                self.status.emit("error", f"Could not switch profile: {error}")
+                self.status.emit("error", self.tr("Could not switch profile: {error}").format(error=error))
                 return
             self.active_slot, self.dpi_index = slot, self.profile(slot).default_dpi_index
             self.activeChanged.emit()
@@ -287,9 +332,11 @@ class MouseState(QObject):
         self.bridge.call(lambda dev: dev.set_current_profile(sector), done)
 
     def set_slot_enabled(self, slot, enabled):
+        if enabled:
+            self.fill_empty(slot)
         entries = self.directory.entries
         if not enabled and not any(e.enabled for e in entries[:slot - 1] + entries[slot:]):
-            self.status.emit("error", "At least one profile has to stay included")
+            self.status.emit("error", self.tr("At least one profile has to stay included"))
             self.profileEdited.emit(slot)  # puts the checkbox back
             return
         entries[slot - 1].enabled = enabled
@@ -312,6 +359,7 @@ class MouseState(QObject):
         """Replace a slot with its factory profile."""
         factory = self.factory[(slot - 1) % len(self.factory)]
         self.profiles[slot - 1] = onboard.Profile.decode(onboard.seal(factory.raw))
+        self.empty.discard(slot)
         self.edit(lambda p: None, slot)
 
     # ------------------------------------------------------------ onboard macros
@@ -384,7 +432,7 @@ class MouseState(QObject):
 
         def finished(_, error):
             if error:
-                self.status.emit("error", f"Couldn't free macro memory: {error}")
+                self.status.emit("error", self.tr("Couldn't free macro memory: {error}").format(error=error))
                 return
             left = settings.load().get("macro_pages", {})
             for mid, sector in unused.items():
@@ -396,11 +444,13 @@ class MouseState(QObject):
     def replace_slot(self, slot, profile):
         """Put an imported profile into a slot."""
         self.profiles[slot - 1] = onboard.Profile.decode(profile.encode())
+        self.empty.discard(slot)
         self.edit(lambda p: None, slot)
 
     def copy_slot(self, source, target):
         copy = onboard.Profile.decode(self.profiles[source - 1].encode())
         self.profiles[target - 1] = copy
+        self.empty.discard(target)
         self.edit(lambda p: None, target)
 
     # ------------------------------------------------------------ live previews

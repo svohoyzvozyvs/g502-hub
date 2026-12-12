@@ -1,8 +1,8 @@
 # Maintainer: Ahmed Saad
 pkgname=g502-hub
-pkgver=0.5.0
-pkgrel=2
-pkgdesc="Unofficial G HUB alternative for the Logitech G502 HERO: DPI, lighting, buttons, macros, Lua scripts, profiles and game rules"
+pkgver=0.7.0
+pkgrel=1
+pkgdesc="Unofficial G HUB alternative for Logitech G502 mice: DPI, lighting, buttons, macros, Lua scripts, profiles and game rules"
 arch=('any')
 url="https://github.com/svohoyzvozyvs/g502-hub"
 license=('GPL-3.0-or-later')
